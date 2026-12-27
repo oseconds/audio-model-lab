@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 370" width="840" height="370" role="img" aria-labelledby="title desc" font-family="Arial, sans-serif" fill="#17212b">
+  <title id="title">Different meters. Same mono.</title>
+  <desc id="desc">The two three-second cells have the same gain. Narrowing the Side component of an 18 ms offset from full to 25% changes Pearson correlation from 0.003806 to 0.883193 and fold-down change from -2.99347 to -0.261313 dB, while Mid RMS remains -37.043677 dBFS.</desc>
+  <metadata>Source: data/2026-12-26-monitoring/depth.csv; SHA-256: 110d5af4280ec6ea00e0baa9c080ebac64747f0f5c28c669a5928f6774614923</metadata>
+  <rect width="840" height="370" fill="#ffffff" />
+  <text x="26" y="36" fill="#17212b" font-size="27" font-weight="bold" text-anchor="start">Different meters. Same mono.</text>
+  <text x="26" y="60" fill="#52606d" font-size="15" font-weight="normal" text-anchor="start">18 ms left/right offset, then Side × 0.25 at fixed gain</text>
+  <circle cx="34" cy="83" r="6" fill="#1557a5" stroke="#ffffff" stroke-width="1" />
+  <text x="48" y="88" fill="#17212b" font-size="15" font-weight="normal" text-anchor="start">Original offset</text>
+  <path d="M210 77 L216 83 L210 89 L204 83 Z" fill="#08776f" stroke="#ffffff" stroke-width="1" />
+  <text x="225" y="88" fill="#17212b" font-size="15" font-weight="normal" text-anchor="start">Narrowed offset</text>
+  <text x="26" y="131" fill="#17212b" font-size="18" font-weight="bold" text-anchor="start">L/R correlation</text>
+  <text x="26" y="152" fill="#52606d" font-size="13" font-weight="normal" text-anchor="start">Pearson r</text>
+  <line x1="326" y1="136" x2="798" y2="136" stroke="#c5ced6" stroke-width="2" stroke-linecap="round" />
+  <line x1="326.0" y1="131" x2="326.0" y2="142" stroke="#c5ced6" stroke-width="1" stroke-linecap="round" />
+  <text x="326.0" y="161" fill="#52606d" font-size="13" font-weight="normal" text-anchor="middle">−1</text>
+  <line x1="562.0" y1="131" x2="562.0" y2="142" stroke="#c5ced6" stroke-width="1" stroke-linecap="round" />
+  <text x="562.0" y="161" fill="#52606d" font-size="13" font-weight="normal" text-anchor="middle">0</text>
+  <line x1="798.0" y1="131" x2="798.0" y2="142" stroke="#c5ced6" stroke-width="1" stroke-linecap="round" />
+  <text x="798.0" y="161" fill="#52606d" font-size="13" font-weight="normal" text-anchor="middle">1</text>
+  <line x1="562.9" y1="136" x2="770.43" y2="136" stroke="#52606d" stroke-width="2" stroke-linecap="round" />
+  <circle cx="562.9" cy="136" r="7" fill="#1557a5" stroke="#ffffff" stroke-width="1" />
+  <text x="562.9" y="119" fill="#1557a5" font-size="16" font-weight="bold" text-anchor="middle">0.004</text>
+  <path d="M770.43 129 L777.43 136 L770.43 143 L763.43 136 Z" fill="#08776f" stroke="#ffffff" stroke-width="1" />
+  <text x="770.43" y="119" fill="#08776f" font-size="16" font-weight="bold" text-anchor="end">0.883</text>
+  <text x="26" y="214" fill="#17212b" font-size="18" font-weight="bold" text-anchor="start">Fold-down change</text>
+  <text x="26" y="235" fill="#52606d" font-size="13" font-weight="normal" text-anchor="start">Relative to stereo RMS (dB)</text>
+  <line x1="326" y1="219" x2="798" y2="219" stroke="#c5ced6" stroke-width="2" stroke-linecap="round" />
+  <line x1="326.0" y1="214" x2="326.0" y2="225" stroke="#c5ced6" stroke-width="1" stroke-linecap="round" />
+  <text x="326.0" y="244" fill="#52606d" font-size="13" font-weight="normal" text-anchor="middle">−4</text>
+  <line x1="562.0" y1="214" x2="562.0" y2="225" stroke="#c5ced6" stroke-width="1" stroke-linecap="round" />
+  <text x="562.0" y="244" fill="#52606d" font-size="13" font-weight="normal" text-anchor="middle">−2</text>
+  <line x1="798.0" y1="214" x2="798.0" y2="225" stroke="#c5ced6" stroke-width="1" stroke-linecap="round" />
+  <text x="798.0" y="244" fill="#52606d" font-size="13" font-weight="normal" text-anchor="middle">0</text>
+  <line x1="444.77" y1="219" x2="767.17" y2="219" stroke="#52606d" stroke-width="2" stroke-linecap="round" />
+  <circle cx="444.77" cy="219" r="7" fill="#1557a5" stroke="#ffffff" stroke-width="1" />
+  <text x="444.77" y="202" fill="#1557a5" font-size="16" font-weight="bold" text-anchor="middle">−2.99</text>
+  <path d="M767.17 212 L774.17 219 L767.17 226 L760.17 219 Z" fill="#08776f" stroke="#ffffff" stroke-width="1" />
+  <text x="767.17" y="202" fill="#08776f" font-size="16" font-weight="bold" text-anchor="end">−0.26</text>
+  <text x="26" y="297" fill="#17212b" font-size="18" font-weight="bold" text-anchor="start">Mid RMS</text>
+  <text x="26" y="318" fill="#52606d" font-size="13" font-weight="normal" text-anchor="start">(L + R) / 2  (dBFS)</text>
+  <line x1="326" y1="302" x2="798" y2="302" stroke="#c5ced6" stroke-width="2" stroke-linecap="round" />
+  <line x1="326.0" y1="297" x2="326.0" y2="308" stroke="#c5ced6" stroke-width="1" stroke-linecap="round" />
+  <text x="326.0" y="327" fill="#52606d" font-size="13" font-weight="normal" text-anchor="middle">−45</text>
+  <line x1="483.33" y1="297" x2="483.33" y2="308" stroke="#c5ced6" stroke-width="1" stroke-linecap="round" />
+  <text x="483.33" y="327" fill="#52606d" font-size="13" font-weight="normal" text-anchor="middle">−40</text>
+  <line x1="640.67" y1="297" x2="640.67" y2="308" stroke="#c5ced6" stroke-width="1" stroke-linecap="round" />
+  <text x="640.67" y="327" fill="#52606d" font-size="13" font-weight="normal" text-anchor="middle">−35</text>
+  <line x1="798.0" y1="297" x2="798.0" y2="308" stroke="#c5ced6" stroke-width="1" stroke-linecap="round" />
+  <text x="798.0" y="327" fill="#52606d" font-size="13" font-weight="normal" text-anchor="middle">−30</text>
+  <path d="M576.36 295 L583.36 302 L576.36 309 L569.36 302 Z" fill="#08776f" stroke="#ffffff" stroke-width="1" />
+  <circle cx="576.36" cy="302" r="11" fill="none" stroke="#1557a5" stroke-width="2" />
+  <text x="576.36" y="285" fill="#17212b" font-size="16" font-weight="bold" text-anchor="middle">Both −37.04</text>
+  <text x="26" y="352" fill="#52606d" font-size="13" font-weight="normal" text-anchor="start">Source: depth.csv · measured three-second cells, before PCM16 export</text>
+</svg>

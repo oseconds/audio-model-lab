@@ -31,6 +31,18 @@ The original [audiogen-research](skills/audiogen-research/SKILL.md) is retained 
 - [Look up exact captions, timed sections, seeds and sampling parameters](data/2026-12-24/runs.json)
 - [Measure a WAV or replay the study](scripts/analysis/README.md) · [Legacy repo skill](skills/audiogen-research/SKILL.md) · [Recording protocol](docs/experiment-protocol.md)
 
+## A closer look at the evidence
+
+![An 18 ms stereo offset has correlation 0.004 and fold-down change −2.99 dB. Narrowing the Side raises correlation to 0.883 and fold-down change to −0.26 dB, but Mid RMS remains −37.04 dBFS in both cells.](figures/stereo-narrowing.svg)
+
+A better-looking meter alone does not repair this mono signal. The two explicit mono renders also matched sample-for-sample after quantization in the recorded study. [Method and limitations](experiments/2026-12-26-monitoring.md#2-same-mono-different-meters) · [Source CSV at 07ebbf0](https://github.com/oseconds/audio-model-lab/blob/07ebbf0241da22b01c1cb853d3bf56b170da3eee/data/2026-12-26-monitoring/depth.csv).
+
+![Scatter plot of input duration and file size in AW-01. Thirteen items were received and scored, five were omitted, and one arrived with its answer key exposed. The longest scored receipt was 16 minutes; the shortest omission was 16 minutes 40 seconds.](figures/audio-receipt.svg)
+
+Different-size encodings of the long files did not establish a simple byte limit. The 15-minute item with an exposed key was received but excluded from accuracy. Five spoken markers only sample temporal coverage. These are observations for one Work tool route, not a product or model guarantee. [AW-01 report](experiments/2026-12-26-astra.md#how-long-was-one-item) · [Source CSV at 07ebbf0](https://github.com/oseconds/audio-model-lab/blob/07ebbf0241da22b01c1cb853d3bf56b170da3eee/data/2026-12-26-astra/length.csv).
+
+[Regenerate both figures](scripts/analysis/plot_readme_evidence.py) with Python 3.10+ (standard library only): `python scripts/analysis/plot_readme_evidence.py`. Use `--check` to verify the tracked SVGs against the published CSVs. No source audio is needed.
+
 ## Experiment index
 
 | Date (KST) | Study and run IDs | What happened | Evidence |
@@ -60,4 +72,4 @@ Use the run IDs to join [requests](data/2026-12-24/runs.json) to [measurements](
 
 ## License
 
-Original code and installable skills: MIT. Original research documentation and rights-cleared data: CC BY 4.0. Third-party and private materials are excluded. See the [licensing scope](LICENSE.md) and [license texts](LICENSES/).
+Original code and skills (including the legacy repo-based skill): MIT. Original research documentation, rights-cleared data and repository-authored evidence figures: CC BY 4.0. Third-party and private materials are excluded. See the [licensing scope](LICENSE.md) and [license texts](LICENSES/).

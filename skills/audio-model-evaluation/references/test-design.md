@@ -8,7 +8,7 @@
 | Input representation | Same source with documented PCM/MP3, crop, resampling, mono/stereo or gain | Coverage and accuracy by condition, comparison of original and actual audition signal |
 | Continuation | Authorized generated reference with new duration vs text-only control | Returned scope, boundary timing/level/phase and repeat variation |
 
-Declare the score and tolerance before the run. A clip may contain many scored slots; slots are not independent samples. Keep answer keys, identifying filenames and analysis outputs out of blind-listener context. A missing input is not a wrong audible answer: report coverage and accuracy separately.
+Declare the score and tolerance before the run. A clip may contain many scored slots; slots are not independent samples. Keep answer keys, identifying filenames and analysis outputs out of blind-listener context. A missing input is not a wrong audible answer: report coverage and accuracy separately. A leaked answer invalidates the affected accuracy trial, even if audio arrived. Record it separately and exclude it from the shared comparison cohort; keep the first response for audit.
 
 ## Run record
 
@@ -16,8 +16,8 @@ Declare the score and tolerance before the run. A clip may contain many scored s
 - Actual product/interface, input route and tool availability, displayed model and known settings, exact prompt.
 - Source and derivative IDs/hashes, provenance, duration, sample rate, bit depth/codec, channels, level, transformations and received intervals.
 - Session boundaries, order, retries, interruptions, omissions, first response, access to tools or keys.
-- Per trial: target, response/measurement, score, method/version, uncertainty and failure reason. Mark abstentions and absent inputs distinctly.
-- Totals attempted/presented/scored/omitted/abstained, variability, limitations and replication requirements.
+- Per trial: target, response/measurement, score, method/version, uncertainty and failure reason. Mark abstentions, absent inputs and contaminated responses distinctly.
+- Totals attempted/presented/scored/omitted/abstained/excluded, variability, limitations and replication requirements.
 
 ## Evidence labels and pitfalls
 

@@ -30,13 +30,15 @@ The public repository includes six CSVs with SHA-256 identities. The operator re
 python scripts/analysis/listen_compare.py baseline
 python scripts/analysis/listen_compare.py verify /path/to/audio
 python scripts/analysis/listen_compare.py template new-run.csv
-# Fill the response column in the copy, then run
+# Fill the response column in the copy. Use the fixed historical comparison cohort:
 python scripts/analysis/listen_compare.py score new-run.csv
+# Only for a fresh, uncontaminated review outside the historical comparison:
+python scripts/analysis/listen_compare.py score new-run.csv --cohort independent
 ```
 
-The operator pack uses the same paths under audio/. The template has 915 rows for 276 items. Preserve file and slot. Use OMIT for each slot of an unavailable file, ? for an abstention and - for silence in the word test. Leave unrun groups as ? and exclude them from comparisons. Report total coverage alongside answered scores. Never treat a transport failure as an auditory miss. The sequence condition reuses mix material. Do not pool these outcomes into a model ranking.
+The operator pack uses the same paths under audio/. The template has 915 rows for 276 items. Preserve file and slot. Use OMIT for each slot of an unavailable file, ? for an abstention, - for silence in the word test and EXPOSED if a key, prior answer or answer-revealing analysis was available to the reviewer before responding. Preserve the original response in the operator log even when the score row is EXPOSED. Leave unrun groups as ? and exclude them from comparisons. Report total coverage alongside answered scores. Never treat a transport failure as an auditory miss. The sequence condition reuses mix material. Do not pool these outcomes into a model ranking.
 
-**Channel warning.** The channel table includes cue predictions under a mono and sampling-grid hypothesis. A cue match for a missing word or canceled tone indicates consistency with that prediction. It does not indicate better fidelity. Report words and detections by physical condition with blank false alarms. Timing/B uses absolute BPM error. Other tasks use exact slot matches. For length, compare returned and omitted items first, then per-position word matches. P09 was excluded from AW-01 accuracy because its key appeared early. Omit it from paired comparisons.
+**Channel warning.** The channel table includes cue predictions under a mono and sampling-grid hypothesis. A cue match for a missing word or canceled tone indicates consistency with that prediction. It does not indicate better fidelity. Report words and detections by physical condition with blank false alarms. Timing/B uses absolute BPM error. Other tasks use exact slot matches. For length, compare returned and omitted items first, then per-position word matches. P09 was received but excluded from AW-01 accuracy because its key appeared early. The default paired score excludes that item even if a new answer is filled; this keeps the historically eligible comparison cohort fixed. Independent scoring can include P09 only after a fresh key-free review. EXPOSED is excluded in both modes; the output reports excluded, omitted and abstained counts separately. If new exposure makes the compared runs differ, report their shared eligible subset rather than claiming a paired comparison.
 
 ## Generate new trials
 

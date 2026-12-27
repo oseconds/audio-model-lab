@@ -4,8 +4,8 @@ Audio Model Lab (0seconds, @oseconds) uses separate licenses by material type. T
 
 | Material | License |
 | --- | --- |
-| Original code in `scripts/` and `examples/`, and installable workflow guidance in `skills/` | [MIT](LICENSES/MIT.txt) |
-| Original research prose, reports, analysis tables and experiment documentation in `docs/`, `experiments/`, `data/`, plus the root README and repository contribution guidance | [CC BY 4.0](LICENSES/CC-BY-4.0.txt), only to the extent the maintainer controls the applicable rights |
+| Original code in `scripts/` and `examples/`, and original workflow guidance in `skills/` (including the legacy repo-based skill) | [MIT](LICENSES/MIT.txt) |
+| Original research prose, reports, analysis tables and experiment documentation in `docs/`, `experiments/`, `data/`, and repository-authored data visualizations in `figures/`, plus the root README and repository contribution guidance | [CC BY 4.0](LICENSES/CC-BY-4.0.txt), only to the extent the maintainer controls the applicable rights |
 | Code snippets authored by the maintainer within research documents | MIT |
 | Third-party material, quotations, linked resources, trademarks, external model/service output where rights are not established, and private media or continuation states | Not licensed by this notice; their own terms/rights apply |
 
