@@ -2,6 +2,24 @@
 
 Independent black-box experiments and practical audio production research by **0seconds** ([@oseconds](https://github.com/oseconds)). The lab studies AI audio generation, model listening and perception, and hybrid production workflows using measurement and DSP. Initial studies focus on OpenAI Sound (AudioGen in ChatGPT Work) and GPT-6.3 Astra audio input. For the unrelated Meta AudioGen model, see [AudioCraft](https://github.com/facebookresearch/audiocraft). No affiliation with OpenAI.
 
+## Quick start
+
+### Copy this prompt to your agent
+
+```text
+Install the Agent Skills from https://github.com/oseconds/audio-model-lab.
+Install both audio-model-evaluation and audio-production-workflow, or choose one.
+Copy the complete selected skill folder(s), then verify that the agent discovers them.
+```
+
+Or install both with the [optional Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) (Node.js 22.20+):
+
+```sh
+npx skills add oseconds/audio-model-lab --skill audio-model-evaluation --skill audio-production-workflow
+```
+
+Remove either `--skill` argument to install only one.
+
 ## Installable agent skills
 
 Choose the workflow by the task, not by the model name:
@@ -11,32 +29,9 @@ Choose the workflow by the task, not by the model name:
 | [audio-model-evaluation](skills/audio-model-evaluation/) | Controlled generation comparisons, input-route tests, blind model listening and DSP evidence |
 | [audio-production-workflow](skills/audio-production-workflow/) | Sound selection and design, sample edits, synthesis, DAW arrangements and mix decisions |
 
-Each new directory is a standalone [Agent Skill](https://agentskills.io/specification) with its own `SKILL.md`, references and MIT license. Copy the **entire selected directory** from this checkout into an agent's supported skills directory (for Codex, for example, `~/.agents/skills/`). Use the agent's documented installer if preferred; select the folder, not only `SKILL.md`. Reload the agent's skills list or start a new session. No repository checkout or network access is required to follow the installed guidance itself. Optional experiments and scripts remain in this repository; audio capabilities depend on the current environment.
+Each directory is a standalone [Agent Skill](https://agentskills.io/specification) with its own `SKILL.md`, references and MIT license. Copy the **entire selected directory** into an agent's supported skills directory (for Codex, for example, `~/.agents/skills/`). Confirm the destination and do not overwrite an existing skill without permission. Reload the agent's skills list or start a new session. No model API key, private audio, repository checkout or network access is required to follow the installed guidance itself. Optional experiments and scripts remain in this repository; audio capabilities depend on the current environment.
 
-### Copy this prompt to your agent
-
-Select one skill or both on the second line, then paste:
-
-```text
-Install Agent Skills from https://github.com/oseconds/audio-model-lab.
-Selection: both (or audio-model-evaluation / audio-production-workflow).
-Use the complete folder(s) skills/audio-model-evaluation and/or
-skills/audio-production-workflow, including references and LICENSE.txt.
-Use main if it contains the selected folders; otherwise use the review
-branch feat/audio-skills-evidence. Confirm the source ref, selected
-skills and supported installation directory before copying. Do not
-overwrite an existing skill without asking. Reload or restart the
-agent, verify that the skills are discovered, and try a small
-non-destructive example. Installation needs no model API key or private audio.
-```
-
-If you already use the [optional Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) (Node.js 22.20+), run from your target project after the skills are on the default branch:
-
-```sh
-npx skills add oseconds/audio-model-lab --skill audio-model-evaluation --skill audio-production-workflow
-```
-
-Remove either `--skill` argument to install only one. For a review branch or a pinned revision, check out that ref separately and use its local clone path in place of `oseconds/audio-model-lab`, or copy the folders manually. Check the installer's selected scope and agent. The manual independent-copy discovery path was tested in Codex; the optional CLI syntax is documented upstream.
+The commands above use the default branch. For a branch preview or pinned revision, check out that ref separately and use its local clone path with the Skills CLI, or copy the folders manually. The manual independent-copy discovery path was tested in Codex; the optional CLI syntax is documented upstream.
 
 ### Try one task after installation
 

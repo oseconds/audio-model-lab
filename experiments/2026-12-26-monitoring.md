@@ -49,6 +49,10 @@ Original input was private AudioGen R2, rubber on glass, [request](../data/2026-
 
 **DSP.** Metrics use the whole three-second float64 cell before export. Fold dB = 20 log10(RMS((L+R)/2) / sqrt(mean((L²+R²)/2))). From 6 to 9 s Mid stayed at −37.044 dBFS RMS. Stereo RMS fell from −34.050 to −36.782 dBFS. The two explicit mono renders at 12 and 15 s matched sample for sample after quantization. At 18 and 21 s Mid again stayed fixed at −35.268 dBFS. Narrowing can improve both summary readings purely by changing their reference.
 
+![Mid/Side scatter plots of the same 18 ms delayed source with Side gain at 100% and 25%, above two overlapping ideal mono frequency responses.](../figures/Monitor-Depth.png)
+
+**Figure 1.** Original plot from the 2026-12-26 Work experiment (three-second 6 s and 9 s cells of the quantized 48 kHz PCM16 monitoring preview). The upper panels show the measured sample distributions and correlation/fold readings. The lower curves show the theoretical equal-copy fixed-delay sum, not a measured spectrum of R2 or a room response. Source: [monitor_plot.py](../scripts/analysis/monitor_plot.py), Matplotlib 3.10.8; [published metrics](../data/2026-12-26-monitoring/depth.csv). The original plot has been retained byte-for-byte (SHA-256 `0f9246886ea5f33a2e357a88222dfd8cf6d105cabd669f68b6c0c7b1ddf65fbe`). The private R2 source is not distributed; the synthetic fixture exercises the plotting method but does not reproduce the measured scatter.
+
 **Direct model review.** Five consecutive six-second excerpts covered the whole preview as FFmpeg 24 kHz mono PCM16 with no added gain. The rasp comes in two groups. The 12 and 15 s repeats seemed alike. At 18 s the rasp acquired a hollow ringing tail. The shift back to a crisp, scratchy attack at 27 s stood out more than the difference between 21 and 24 s. Processing labels were known. Stereo position, perceived distance on monitors and human preference remain untested.
 
 ### What the Hwimori routing explains

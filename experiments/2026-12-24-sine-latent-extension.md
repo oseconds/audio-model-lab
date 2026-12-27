@@ -42,4 +42,8 @@ All L/R correlations exceeded 0.999998. The stereo T7 minus T1 residual was −4
 
 T6 retained the source peak. Its 440 Hz band was 64.48 dB below the 880 Hz band. Both fresh requests missed 440 Hz. This limits claims about text control or the causal strength of the reference. Neither the measured pitch nor exposed parameter names identify a model architecture.
 
+![Three panels: waveform within 3 ms of the extension boundary, a 1 ms RMS envelope dipping below −60 dBFS in the first 200 ms, and relative spectra for the source and the two 440 Hz requests.](../figures/Tone-test.png)
+
+**Figure 1.** Original plot from the 2026-12-24 Work study, retained without modification (Matplotlib 3.10.8; SHA-256 `5e971265214738d93bff542c1e6becfb6ab0939cae95016572a065e756bf7412`). The first two panels show six extension conditions (T1–T6) around the 4.000 s join; the middle panel plots 1 ms RMS through the first 200 ms of each extension. The third compares relative spectra of the source T0, DAT extension T6 and fresh generation T8. The table above also includes the repeated baseline T7; it is not a separate trace in this figure. See [recorded inputs](../data/2026-12-24/runs.json) and [reanalyzed numerical results](../data/2026-12-24/tones.csv). Original WAVs and continuation states remain private; the public summary does not contain the full sample arrays needed to reproduce this exact plot. No new generation or plot reconstruction was performed for this publication.
+
 **Proposed follow-up.** Compare harmonic changes under a square-wave request with matched fresh controls and multiple independent sources. Treat join silence and steady-state pitch as separate outcomes.
