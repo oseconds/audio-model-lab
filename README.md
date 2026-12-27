@@ -2,6 +2,82 @@
 
 Independent black-box experiments and practical audio production research by **0seconds** ([@oseconds](https://github.com/oseconds)). The lab studies AI audio generation, model listening and perception, and hybrid production workflows using measurement and DSP. Initial studies focus on OpenAI Sound (AudioGen in ChatGPT Work) and GPT-6.3 Astra audio input. For the unrelated Meta AudioGen model, see [AudioCraft](https://github.com/facebookresearch/audiocraft). No affiliation with OpenAI.
 
+## Quick start
+
+### Copy this prompt to your agent
+
+```text
+Install the Agent Skills from https://github.com/oseconds/audio-model-lab.
+Install both audio-model-evaluation and audio-production-workflow, or choose one.
+Copy the complete selected skill folder(s), then verify that the agent discovers them.
+```
+
+Or install both with the [optional Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) (Node.js 22.20+):
+
+```sh
+npx skills add oseconds/audio-model-lab --skill audio-model-evaluation --skill audio-production-workflow
+```
+
+Remove either `--skill` argument to install only one.
+
+## Installable agent skills
+
+Choose the workflow by the task, not by the model name:
+
+| Skill | Use it for |
+| --- | --- |
+| [audio-model-evaluation](skills/audio-model-evaluation/) | Controlled generation comparisons, input-route tests, blind model listening and DSP evidence |
+| [audio-production-workflow](skills/audio-production-workflow/) | Sound selection and design, sample edits, synthesis, DAW arrangements and mix decisions |
+
+Each directory is a standalone [Agent Skill](https://agentskills.io/specification) with its own `SKILL.md`, references and MIT license. Copy the **entire selected directory** into an agent's supported skills directory (for Codex, for example, `~/.agents/skills/`). Confirm the destination and do not overwrite an existing skill without permission. Reload the agent's skills list or start a new session. No model API key, private audio, repository checkout or network access is required to follow the installed guidance itself. Optional experiments and scripts remain in this repository; audio capabilities depend on the current environment.
+
+The commands above use the default branch. For a branch preview or pinned revision, check out that ref separately and use its local clone path with the Skills CLI, or copy the folders manually. The manual independent-copy discovery path was tested in Codex; the optional CLI syntax is documented upstream.
+
+### Try one task after installation
+
+**Evaluation**
+
+```text
+Use audio-model-evaluation to design a small blind comparison of
+pulse-count accuracy at original and reduced playback speed.
+Keep the answer key outside the listener's context; specify the
+control, randomized order, received intervals and scoring rule.
+If audio input is unavailable, report it and do not claim listening.
+```
+
+**Production**
+
+```text
+Use audio-production-workflow to help retune a percussive sample
+without losing its attack. Compare the original, whole-hit rate
+tuning and a separate tuned body within the musical phrase.
+Keep the original and edits reversible. If no audio is supplied,
+give a concrete editing and listening recipe without claiming to hear it.
+```
+
+The original [audiogen-research](skills/audiogen-research/SKILL.md) is retained for existing repo-based workflows. It still expects the full checkout; choose one of the two new skills for standalone installation.
+
+## Offline quick check
+
+After cloning the repository, run these from its root with Python 3.10+. The checks use only the standard library, the tracked records and no model calls or audio downloads:
+
+```sh
+python scripts/analysis/check_records.py
+python scripts/analysis/test_listen_compare.py
+python scripts/analysis/listen_compare.py baseline
+python scripts/analysis/plot_readme_evidence.py --check
+```
+
+For maintainers, strict YAML metadata and independent-folder links are checked with [test_skill_metadata.py](scripts/analysis/test_skill_metadata.py) (requires PyYAML; tested with 6.0.3). For numerical DSP tests, see [analysis setup](scripts/analysis/README.md).
+
+| Evidence | Status / what the check establishes |
+| --- | --- |
+| Record and score consistency | Offline checks reproduce stored baseline scores, validate the initial 18 requests / 67 edits and local links, and verify figures against public CSVs. |
+| DSP method | Synthetic signal unit tests exercise numerical measurements; the real-source comparisons remain tied to recorded methods and hashes. |
+| Original audio replay | Historical byte-for-byte rebuilds are reported in the study. Original media stays private, so public readers cannot independently replay those recordings from hashes. |
+| Model listening | AW-01 records one Work tool route and first responses with omissions and known exposure handled separately. Fresh independent, cross-route and human listening validation remain open. |
+| Next comparison | A new seeded, key-free evaluation pack is proposed for future model comparisons; the published answers remain a historical record, not a hidden test. |
+
 **Start with a task**
 
 - [Compare audio input across models](docs/listening-benchmark.md) · [GPT-6.3 Astra in Work](experiments/2026-12-26-astra.md)
@@ -16,7 +92,19 @@ Independent black-box experiments and practical audio production research by **0
 - [Production roadmap: eight-pad kit, 16-bar study, break edit and picture cue](docs/production-roadmap.md)
 - [Prompt for isolated hits, edit in Python, check in a DAW](docs/prompt-and-dsp-workflow.md)
 - [Look up exact captions, timed sections, seeds and sampling parameters](data/2026-12-24/runs.json)
-- [Measure a WAV or replay the study](scripts/analysis/README.md) · [Agent skill](skills/audiogen-research/SKILL.md) · [Recording protocol](docs/experiment-protocol.md)
+- [Measure a WAV or replay the study](scripts/analysis/README.md) · [Legacy repo skill](skills/audiogen-research/SKILL.md) · [Recording protocol](docs/experiment-protocol.md)
+
+## A closer look at the evidence
+
+![An 18 ms stereo offset has correlation 0.004 and fold-down change −2.99 dB. Narrowing the Side raises correlation to 0.883 and fold-down change to −0.26 dB, but Mid RMS remains −37.04 dBFS in both cells.](figures/stereo-narrowing.svg)
+
+A better-looking meter alone does not repair this mono signal. The two explicit mono renders also matched sample-for-sample after quantization in the recorded study. [Method and limitations](experiments/2026-12-26-monitoring.md#2-same-mono-different-meters) · [Source CSV at 07ebbf0](https://github.com/oseconds/audio-model-lab/blob/07ebbf0241da22b01c1cb853d3bf56b170da3eee/data/2026-12-26-monitoring/depth.csv).
+
+![Scatter plot of input duration and file size in AW-01. Thirteen items were received and scored, five were omitted, and one arrived with its answer key exposed. The longest scored receipt was 16 minutes; the shortest omission was 16 minutes 40 seconds.](figures/audio-receipt.svg)
+
+Different-size encodings of the long files did not establish a simple byte limit. The 15-minute item with an exposed key was received but excluded from accuracy. Five spoken markers only sample temporal coverage. These are observations for one Work tool route, not a product or model guarantee. [AW-01 report](experiments/2026-12-26-astra.md#how-long-was-one-item) · [Source CSV at 07ebbf0](https://github.com/oseconds/audio-model-lab/blob/07ebbf0241da22b01c1cb853d3bf56b170da3eee/data/2026-12-26-astra/length.csv).
+
+[Regenerate both figures](scripts/analysis/plot_readme_evidence.py) with Python 3.10+ (standard library only): `python scripts/analysis/plot_readme_evidence.py`. Use `--check` to verify the tracked SVGs against the published CSVs. No source audio is needed.
 
 ## Experiment index
 
@@ -44,3 +132,7 @@ The initial 2026-12-24 study reanalyzed 18 original WAVs and 67 derived WAVs fro
 Use the run IDs to join [requests](data/2026-12-24/runs.json) to [measurements](data/2026-12-24/raw.csv). A parent ID means that the original generated continuation state was supplied to `extend_audio`. The model version, internal representation and sampler implementation were unknown. Check the available interface in your session before assuming support.
 
 [How to add a dated experiment](AGENTS.md)
+
+## License
+
+Original code and skills (including the legacy repo-based skill): MIT. Original research documentation, rights-cleared data and repository-authored evidence figures: CC BY 4.0. Third-party and private materials are excluded. See the [licensing scope](LICENSE.md) and [license texts](LICENSES/).
