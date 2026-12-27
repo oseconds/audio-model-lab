@@ -1,6 +1,6 @@
 ---
 name: audio-production-workflow
-description: Use when creating or revising a concrete audio deliverable: sound design, sample choice, sampler kits, arrangement, edits, EQ and space, or gesture-to-control mapping with generation, recording, synthesis, DAWs and DSP. For comparative model benchmarks, use an evaluation workflow.
+description: "Use when creating or revising a concrete audio deliverable: sound design, sample choice, sampler kits, arrangement, edits, EQ and space, or gesture-to-control mapping with generation, recording, synthesis, DAWs and DSP. For comparative model benchmarks, use an evaluation workflow."
 license: MIT
 ---
 

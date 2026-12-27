@@ -1,6 +1,6 @@
 ---
 name: audio-model-evaluation
-description: Use when evaluating or benchmarking AI audio models or input routes: generation, prompt adherence, blind listening, input representation, and controlled timing, pitch, stereo or DSP comparisons. For a production deliverable, use a production workflow instead.
+description: "Use when evaluating or benchmarking AI audio models or input routes: generation, prompt adherence, blind listening, input representation, and controlled timing, pitch, stereo or DSP comparisons. For a production deliverable, use a production workflow instead."
 license: MIT
 ---
 

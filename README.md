@@ -8,12 +8,80 @@ Choose the workflow by the task, not by the model name:
 
 | Skill | Use it for |
 | --- | --- |
-| [audio-model-evaluation](skills/audio-model-evaluation/SKILL.md) | Controlled generation comparisons, input-route tests, blind model listening and DSP evidence |
-| [audio-production-workflow](skills/audio-production-workflow/SKILL.md) | Sound selection and design, sample edits, synthesis, DAW arrangements and mix decisions |
+| [audio-model-evaluation](skills/audio-model-evaluation/) | Controlled generation comparisons, input-route tests, blind model listening and DSP evidence |
+| [audio-production-workflow](skills/audio-production-workflow/) | Sound selection and design, sample edits, synthesis, DAW arrangements and mix decisions |
 
 Each new directory is a standalone [Agent Skill](https://agentskills.io/specification) with its own `SKILL.md`, references and MIT license. Copy the **entire selected directory** from this checkout into an agent's supported skills directory (for Codex, for example, `~/.agents/skills/`). Use the agent's documented installer if preferred; select the folder, not only `SKILL.md`. Reload the agent's skills list or start a new session. No repository checkout or network access is required to follow the installed guidance itself. Optional experiments and scripts remain in this repository; audio capabilities depend on the current environment.
 
+### Copy this prompt to your agent
+
+Select one skill or both on the second line, then paste:
+
+```text
+Install Agent Skills from https://github.com/oseconds/audio-model-lab.
+Selection: both (or audio-model-evaluation / audio-production-workflow).
+Use the complete folder(s) skills/audio-model-evaluation and/or
+skills/audio-production-workflow, including references and LICENSE.txt.
+Use main if it contains the selected folders; otherwise use the review
+branch feat/audio-skills-evidence. Confirm the source ref, selected
+skills and supported installation directory before copying. Do not
+overwrite an existing skill without asking. Reload or restart the
+agent, verify that the skills are discovered, and try a small
+non-destructive example. Installation needs no model API key or private audio.
+```
+
+If you already use the [optional Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) (Node.js 22.20+), run from your target project after the skills are on the default branch:
+
+```sh
+npx skills add oseconds/audio-model-lab --skill audio-model-evaluation --skill audio-production-workflow
+```
+
+Remove either `--skill` argument to install only one. For a review branch or a pinned revision, check out that ref separately and use its local clone path in place of `oseconds/audio-model-lab`, or copy the folders manually. Check the installer's selected scope and agent. The manual independent-copy discovery path was tested in Codex; the optional CLI syntax is documented upstream.
+
+### Try one task after installation
+
+**Evaluation**
+
+```text
+Use audio-model-evaluation to design a small blind comparison of
+pulse-count accuracy at original and reduced playback speed.
+Keep the answer key outside the listener's context; specify the
+control, randomized order, received intervals and scoring rule.
+If audio input is unavailable, report it and do not claim listening.
+```
+
+**Production**
+
+```text
+Use audio-production-workflow to help retune a percussive sample
+without losing its attack. Compare the original, whole-hit rate
+tuning and a separate tuned body within the musical phrase.
+Keep the original and edits reversible. If no audio is supplied,
+give a concrete editing and listening recipe without claiming to hear it.
+```
+
 The original [audiogen-research](skills/audiogen-research/SKILL.md) is retained for existing repo-based workflows. It still expects the full checkout; choose one of the two new skills for standalone installation.
+
+## Offline quick check
+
+After cloning the repository, run these from its root with Python 3.10+. The checks use only the standard library, the tracked records and no model calls or audio downloads:
+
+```sh
+python scripts/analysis/check_records.py
+python scripts/analysis/test_listen_compare.py
+python scripts/analysis/listen_compare.py baseline
+python scripts/analysis/plot_readme_evidence.py --check
+```
+
+For maintainers, strict YAML metadata and independent-folder links are checked with [test_skill_metadata.py](scripts/analysis/test_skill_metadata.py) (requires PyYAML; tested with 6.0.3). For numerical DSP tests, see [analysis setup](scripts/analysis/README.md).
+
+| Evidence | Status / what the check establishes |
+| --- | --- |
+| Record and score consistency | Offline checks reproduce stored baseline scores, validate the initial 18 requests / 67 edits and local links, and verify figures against public CSVs. |
+| DSP method | Synthetic signal unit tests exercise numerical measurements; the real-source comparisons remain tied to recorded methods and hashes. |
+| Original audio replay | Historical byte-for-byte rebuilds are reported in the study. Original media stays private, so public readers cannot independently replay those recordings from hashes. |
+| Model listening | AW-01 records one Work tool route and first responses with omissions and known exposure handled separately. Fresh independent, cross-route and human listening validation remain open. |
+| Next comparison | A new seeded, key-free evaluation pack is proposed for future model comparisons; the published answers remain a historical record, not a hidden test. |
 
 **Start with a task**
 
