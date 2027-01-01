@@ -22,6 +22,10 @@ A specified breakbeat IDM, 160 BPM, D minor, instruments and four sections. B de
 
 The reel uses the same order at 0, 26, 52, 78, 104 and 130 s, with 2 s gaps. Each take was scaled toward −20 dBFS RMS subject to a −1 dBFS sample-peak cap. A1 and A2 had 98.4% and 92.1% of measured power below 120 Hz. B1 and B2 had 0.0% and 2.7%, and C1 and C2 had 1.5% and 0.6%. The spectral and envelope differences show substantial variation between takes. Autocorrelation peaks are tempo candidates, and no beat grid or instrumentation was manually verified.
 
+![Raw stereo RMS envelopes for six music takes](../figures/2027-01-01-audiogen-music-envelopes.png)
+
+Figure 1. Original stereo RMS in 100 ms windows. Dashed lines mark the requested 6 s section boundaries. Each panel has its own take label and shares the same axes.
+
 ## 3. Duration check
 
 [48 s copy](../data/2027-01-01-audiogen-prompt-continuation/audio/AudioGen-A2-48s.mp3) · [76 s length check](../data/2027-01-01-audiogen-prompt-continuation/audio/AudioGen-A2-Length-Check.mp3) · [Frame and level record](../data/2027-01-01-audiogen-prompt-continuation/length-check.json)
@@ -48,6 +52,10 @@ The mid signal, (L+R)/2, was resampled to 24 kHz. Candidate onsets came from pos
 | A/B | 0.960 | 0.464 | 0.836 |
 
 O is the original. Each null uses 300 draws. The bar shuffle assumes the requested 160 BPM in 4/4. High scores also occur for C and under bar shuffling. The detector has no manually labeled drum hits, so the figures do not verify an unchanged drum pattern. The [band-limited mid waveform cosines](../data/2027-01-01-audiogen-prompt-continuation/rhythm-band-waveform.json) show O/A and O/B at 0.9525 and 0.9653 in 40–120 Hz, while O/C is 0.0678. The [full validation](../data/2027-01-01-audiogen-prompt-continuation/rhythm-validation.json) and [feature analysis](../data/2027-01-01-audiogen-prompt-continuation/rhythm-features.json) retain the other controls and windows.
+
+![Mid-signal onset candidates for the source and three extensions](../figures/2027-01-01-audiogen-rhythm-onsets.png)
+
+Figure 2. Candidate peaks in 2–8 kHz spectral flux. O uses source seconds 18–24; A, B and C use extension seconds 0–6. Grid lines assume 160 BPM in 4/4. The marks are detector candidates, not annotated drum hits.
 
 ## Evidence and production decisions
 
