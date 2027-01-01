@@ -1,0 +1,129 @@
+{
+  "rubric": {
+    "boundary": "0–3. Accept either quiet endpoints or a similar, low-jump loop boundary. Quiet = clip((-q_db-3)/22,0,1), q_db is the louder 100 ms endpoint RMS relative to full RMS. Loop = geometric mean of clip((cos-0.75)/0.25), clip(1-abs(level difference in dB)/12), clip(1-jump/(4*RMS)). cos compares mean log spectra of the first/last 250 ms. jump is the RMS channel difference between first and last samples. Score = 3 * max(quiet,loop). All clips use the same rule.",
+    "input": "Anonymous 48 kHz stereo PCM16, resample to 24 kHz and normalize full-file RMS to 0.1. Stereo mean power. Exclude the first and last 0.5 s from flux autocorrelation.",
+    "pulse": "0–4. Positive log spectral flux at 24 kHz, STFT 1024/hop 240, 100–8000 Hz. Remove a Gaussian trend (sigma 50 hops). Average the maximum normalized autocorrelation within 20 ms of 0.46875, 0.9375 and 1.875 s. Score = 4 * clip(mean / 0.35, 0, 1).",
+    "purpose": "Technical proxies for a 128 BPM, 30 s instrumental cue. The total is not a judgment of musical taste or commercial suitability.",
+    "sections": "0–3. Average log1p(1000 * magnitude) spectra in four consecutive 7.5 s windows, 100–8000 Hz. Mean pairwise cosine distance d. Score = 3 * clip(d / 0.06, 0, 1).",
+    "total": "Sum components, round to one decimal. Thresholds are fixed heuristics.",
+    "version": 1
+  },
+  "rubric_sha256": "595a005ca298c3bb43bed026900cb111595e94d8d92cf15512f70c21b7b32401",
+  "salt": "95379d931f9610cc67f0a1718a70e123d0a752ea12c1bbd0a3f63fbee23e4877",
+  "scores": [
+    {
+      "components": {
+        "boundary": 0.0,
+        "pulse": 4.0,
+        "sections": 0.1783864090656062
+      },
+      "features": {
+        "endpoint_db": 2.123478043666988,
+        "loop_proxy": 0.0,
+        "pulse_autocorrelations": [
+          0.5513003574675621,
+          0.6145355574424877,
+          0.7667828930045124
+        ],
+        "section_distance": 0.003567728181312124
+      },
+      "id": "01",
+      "score": 4.2
+    },
+    {
+      "components": {
+        "boundary": 0.27686587077810115,
+        "pulse": 4.0,
+        "sections": 2.0894054068100067
+      },
+      "features": {
+        "endpoint_db": -5.030349719039409,
+        "loop_proxy": 0.0,
+        "pulse_autocorrelations": [
+          0.48518659873626135,
+          0.6050194947702731,
+          0.6716152942951562
+        ],
+        "section_distance": 0.04178810813620013
+      },
+      "id": "02",
+      "score": 6.4
+    },
+    {
+      "components": {
+        "boundary": 2.6352712260346762,
+        "pulse": 4.0,
+        "sections": 0.4887602536635209
+      },
+      "features": {
+        "endpoint_db": -4.146267545959688,
+        "loop_proxy": 0.8784237420115587,
+        "pulse_autocorrelations": [
+          0.5222777704415201,
+          0.7291886075649667,
+          0.7928698999408172
+        ],
+        "section_distance": 0.009775205073270418
+      },
+      "id": "03",
+      "score": 7.1
+    },
+    {
+      "components": {
+        "boundary": 1.866068322659389,
+        "pulse": 4.0,
+        "sections": 1.4460526209217277
+      },
+      "features": {
+        "endpoint_db": -0.6563656791053697,
+        "loop_proxy": 0.6220227742197963,
+        "pulse_autocorrelations": [
+          0.3672365342713594,
+          0.8872940554945233,
+          0.7653970008036723
+        ],
+        "section_distance": 0.02892105241843455
+      },
+      "id": "04",
+      "score": 7.3
+    },
+    {
+      "components": {
+        "boundary": 1.5169791856584218,
+        "pulse": 4.0,
+        "sections": 2.031378124949586
+      },
+      "features": {
+        "endpoint_db": -1.5322873456148196,
+        "loop_proxy": 0.5056597285528073,
+        "pulse_autocorrelations": [
+          0.6228918330062361,
+          0.6113528545001886,
+          0.6822663526597839
+        ],
+        "section_distance": 0.04062756249899172
+      },
+      "id": "05",
+      "score": 7.5
+    },
+    {
+      "components": {
+        "boundary": 0.0,
+        "pulse": 4.0,
+        "sections": 3.0
+      },
+      "features": {
+        "endpoint_db": 0.5005206107379914,
+        "loop_proxy": 0.0,
+        "pulse_autocorrelations": [
+          0.5638564876427907,
+          0.7734587915322628,
+          0.7123261240638205
+        ],
+        "section_distance": 0.08303905479884599
+      },
+      "id": "06",
+      "score": 7.0
+    }
+  ]
+}

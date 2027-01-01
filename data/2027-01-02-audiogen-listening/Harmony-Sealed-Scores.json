@@ -1,0 +1,100 @@
+{
+  "rubric": {
+    "analysis": "Stereo mean STFT power, 4096 samples, hop 1024 at 24 kHz. Exclude first and last 2 s.",
+    "aperiodicity": "3 * clip((0.60 - max autocorrelation) / 0.50, 0, 1). Subtract a Gaussian-smoothed flux trend (sigma 12 hops); use biased, zero-lag-normalized autocorrelation at 0.25–2 s lags.",
+    "continuity": "3 * clip((4.5 - P95/median positive log spectral flux) / 3.5, 0, 1). Flux uses 60–6000 Hz and log1p(1000 * magnitude).",
+    "development": "4 * clip(mean pairwise chroma cosine distance / 0.12, 0, 1). Six 4 s windows from 3–27 s. Chroma sums 55–1760 Hz power into nearest equal-tempered pitch classes.",
+    "input": "Anonymous stereo PCM16 WAV, 48 kHz, 30 s. Downsample to 24 kHz, normalize whole-file RMS to 0.1.",
+    "purpose": "Signal-based proxies for a continuous, slowly evolving, pulse-free texture. Not a listening-quality judgment.",
+    "total": "Sum the three components and round to one decimal. Thresholds are fixed heuristics. Static harmony is intentionally less likely to earn development points.",
+    "version": "1"
+  },
+  "rubric_sha256": "8a2a1785530cbf8f87e7ba31924b86862dabcfd7e2eeb5717c504ae8004d2655",
+  "salt": "f3379eab511fe813611c785eae28b63bd41b6e85afd920b2dba816bfe2b8f9fa",
+  "scores": [
+    {
+      "blind_id": "01",
+      "components": {
+        "aperiodicity": 2.86,
+        "continuity": 2.745,
+        "development": 4.0
+      },
+      "features": {
+        "flux_p95_median": 1.2971417787823178,
+        "max_flux_autocorrelation": 0.12338907552401226,
+        "mean_chroma_cosine_distance": 0.5978146556991466
+      },
+      "score": 9.6
+    },
+    {
+      "blind_id": "02",
+      "components": {
+        "aperiodicity": 2.673,
+        "continuity": 2.515,
+        "development": 3.046
+      },
+      "features": {
+        "flux_p95_median": 1.5653206568444349,
+        "max_flux_autocorrelation": 0.15449209420315008,
+        "mean_chroma_cosine_distance": 0.09139389556777629
+      },
+      "score": 8.2
+    },
+    {
+      "blind_id": "03",
+      "components": {
+        "aperiodicity": 2.838,
+        "continuity": 2.432,
+        "development": 4.0
+      },
+      "features": {
+        "flux_p95_median": 1.6625250919842451,
+        "max_flux_autocorrelation": 0.12706560877034412,
+        "mean_chroma_cosine_distance": 0.25533155856556883
+      },
+      "score": 9.3
+    },
+    {
+      "blind_id": "04",
+      "components": {
+        "aperiodicity": 2.772,
+        "continuity": 2.619,
+        "development": 4.0
+      },
+      "features": {
+        "flux_p95_median": 1.444144778404793,
+        "max_flux_autocorrelation": 0.13805980423195197,
+        "mean_chroma_cosine_distance": 0.3781213712932532
+      },
+      "score": 9.4
+    },
+    {
+      "blind_id": "05",
+      "components": {
+        "aperiodicity": 3.0,
+        "continuity": 2.73,
+        "development": 4.0
+      },
+      "features": {
+        "flux_p95_median": 1.314801323289434,
+        "max_flux_autocorrelation": 0.08620404271597326,
+        "mean_chroma_cosine_distance": 0.6015557535425905
+      },
+      "score": 9.7
+    },
+    {
+      "blind_id": "06",
+      "components": {
+        "aperiodicity": 3.0,
+        "continuity": 2.496,
+        "development": 4.0
+      },
+      "features": {
+        "flux_p95_median": 1.5877373452993044,
+        "max_flux_autocorrelation": 0.06556372128884444,
+        "mean_chroma_cosine_distance": 0.5100133508257773
+      },
+      "score": 9.5
+    }
+  ]
+}

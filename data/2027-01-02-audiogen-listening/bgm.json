@@ -1,0 +1,38 @@
+[
+  {
+    "condition": "stealth",
+    "seed": 75942,
+    "description": "Original instrumental electronic soundtrack, 30 seconds, 128 BPM, 4/4, D minor. Warm analog synth chords, rounded synth bass, muted marimba-like plucks, airy pads and tight soft electronic drums. A simple original plucked motif. Clean polished mix, no speech or vocals. Looping game stealth background music. Keep the same tempo and palette, with a low, restrained sense of tension. Let the bass and muted plucks trade syncopated accents, introduce a subtle variation every four bars, and return to the opening harmony and groove at bar 16. Seamless loop, no fade, no dramatic ending.",
+    "blind_id": "01"
+  },
+  {
+    "condition": "ad",
+    "seed": 75942,
+    "description": "Original instrumental electronic soundtrack, 30 seconds, 128 BPM, 4/4, D minor. Warm analog synth chords, rounded synth bass, muted marimba-like plucks, airy pads and tight soft electronic drums. A simple original plucked motif. Clean polished mix, no speech or vocals. Commercial product film underscore. Open with the motif in the first four bars, build layers over bars 5–8, open into a brighter reveal over bars 9–12, then resolve cleanly over bars 13–16 with a short natural tail. Confident and spacious, support a 30-second product reveal.",
+    "blind_id": "02"
+  },
+  {
+    "condition": "explore",
+    "seed": 75942,
+    "description": "Original instrumental electronic soundtrack, 30 seconds, 128 BPM, 4/4, D minor. Warm analog synth chords, rounded synth bass, muted marimba-like plucks, airy pads and tight soft electronic drums. A simple original plucked motif. Clean polished mix, no speech or vocals. Looping game exploration background music. Maintain a relaxed, quietly curious groove for 16 bars. Let small variations enter every four bars while keeping the motif and pulse consistent. End at a matching harmonic and rhythmic point so bar 16 leads seamlessly back into bar 1. No fade or final cadence.",
+    "blind_id": "03"
+  },
+  {
+    "condition": "explore",
+    "seed": 75941,
+    "description": "Original instrumental electronic soundtrack, 30 seconds, 128 BPM, 4/4, D minor. Warm analog synth chords, rounded synth bass, muted marimba-like plucks, airy pads and tight soft electronic drums. A simple original plucked motif. Clean polished mix, no speech or vocals. Looping game exploration background music. Maintain a relaxed, quietly curious groove for 16 bars. Let small variations enter every four bars while keeping the motif and pulse consistent. End at a matching harmonic and rhythmic point so bar 16 leads seamlessly back into bar 1. No fade or final cadence.",
+    "blind_id": "04"
+  },
+  {
+    "condition": "stealth",
+    "seed": 75941,
+    "description": "Original instrumental electronic soundtrack, 30 seconds, 128 BPM, 4/4, D minor. Warm analog synth chords, rounded synth bass, muted marimba-like plucks, airy pads and tight soft electronic drums. A simple original plucked motif. Clean polished mix, no speech or vocals. Looping game stealth background music. Keep the same tempo and palette, with a low, restrained sense of tension. Let the bass and muted plucks trade syncopated accents, introduce a subtle variation every four bars, and return to the opening harmony and groove at bar 16. Seamless loop, no fade, no dramatic ending.",
+    "blind_id": "05"
+  },
+  {
+    "condition": "ad",
+    "seed": 75941,
+    "description": "Original instrumental electronic soundtrack, 30 seconds, 128 BPM, 4/4, D minor. Warm analog synth chords, rounded synth bass, muted marimba-like plucks, airy pads and tight soft electronic drums. A simple original plucked motif. Clean polished mix, no speech or vocals. Commercial product film underscore. Open with the motif in the first four bars, build layers over bars 5–8, open into a brighter reveal over bars 9–12, then resolve cleanly over bars 13–16 with a short natural tail. Confident and spacious, support a 30-second product reveal.",
+    "blind_id": "06"
+  }
+]

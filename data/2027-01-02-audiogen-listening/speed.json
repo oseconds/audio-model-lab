@@ -1,0 +1,32 @@
+[
+  {
+    "condition": 0,
+    "seed": 75941,
+    "description": "Original instrumental broken-beat electronica on a stereo tape. The original performance at normal speed is 90 BPM: a syncopated dry rimshot groove, deep rounded bass, a short bright plucked electric piano motif and tiny metallic hits with long dub echo tails. No speech or vocals. The tape plays forwards at normal speed. Sharp attacks followed by decays."
+  },
+  {
+    "condition": 1,
+    "seed": 75941,
+    "description": "Original instrumental broken-beat electronica on a stereo tape. The original performance at normal speed is 180 BPM: a syncopated dry rimshot groove, deep rounded bass, a short bright plucked electric piano motif and tiny metallic hits with long dub echo tails. No speech or vocals. The tape plays forwards at normal speed. Sharp attacks followed by decays."
+  },
+  {
+    "condition": 2,
+    "seed": 75941,
+    "description": "Original instrumental broken-beat electronica on a stereo tape. The original performance at normal speed is 360 BPM: a syncopated dry rimshot groove, deep rounded bass, a short bright plucked electric piano motif and tiny metallic hits with long dub echo tails. No speech or vocals. The tape plays forwards at normal speed. Sharp attacks followed by decays."
+  },
+  {
+    "condition": 2,
+    "seed": 75941,
+    "description": "Original instrumental broken-beat electronica on a stereo tape. The original performance at normal speed is 90 BPM: a syncopated dry rimshot groove, deep rounded bass, a short bright plucked electric piano motif and tiny metallic hits with long dub echo tails. No speech or vocals. The entire tape plays at double speed throughout, like a 2x varispeed transfer. The recorded output sounds one octave higher, with a frantic 180 BPM pulse and short bright chip-like attacks."
+  },
+  {
+    "condition": 4,
+    "seed": 75941,
+    "description": "Original instrumental broken-beat electronica on a stereo tape. The original performance at normal speed is 90 BPM: a syncopated dry rimshot groove, deep rounded bass, a short bright plucked electric piano motif and tiny metallic hits with long dub echo tails. No speech or vocals. The entire tape plays at quadruple speed throughout, like a 4x varispeed transfer. The recorded output sounds two octaves higher, with a frantic 360 BPM pulse and short bright chip-like attacks."
+  },
+  {
+    "condition": 5,
+    "seed": 75941,
+    "description": "Original instrumental micro-sound glitch electronica, extremely rapid bursts of syncopated rimshots, tiny metallic impacts, a bright plucked electric piano motif, rounded bass and fragmented dub echoes. Hyperfast grain-scale percussion. No vocals."
+  }
+]
