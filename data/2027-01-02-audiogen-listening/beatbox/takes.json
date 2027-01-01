@@ -1,0 +1,329 @@
+[
+  {
+    "condition": 0,
+    "seed": 75941,
+    "description": "Kick |x.x.x.x.........|\nKick |x.x.x.x.........|\nKick |x.x.x.x.........|\nKick |x.x.x.x.........|",
+    "peaks_s": [
+      0.06,
+      0.535,
+      1.035,
+      1.535,
+      2.035,
+      2.535,
+      3.035,
+      3.535,
+      4.035,
+      4.535,
+      5.035,
+      5.535,
+      6.035,
+      6.535,
+      7.035,
+      7.535
+    ],
+    "second_half_minus_first_db": [
+      1.2000000476837158,
+      -0.0,
+      0.0,
+      -0.10000000149011612
+    ]
+  },
+  {
+    "condition": 0,
+    "seed": 75942,
+    "description": "Kick |x.x.x.x.........|\nKick |x.x.x.x.........|\nKick |x.x.x.x.........|\nKick |x.x.x.x.........|",
+    "peaks_s": [
+      0.06,
+      0.54,
+      1.04,
+      1.54,
+      2.04,
+      2.54,
+      3.04,
+      3.54,
+      4.04,
+      4.535,
+      5.04,
+      5.54,
+      6.04,
+      6.54,
+      7.04,
+      7.54
+    ],
+    "second_half_minus_first_db": [
+      0.6000000238418579,
+      -0.0,
+      -0.6000000238418579,
+      -0.10000000149011612
+    ]
+  },
+  {
+    "condition": 1,
+    "seed": 75941,
+    "description": "Boom boom boom boom ........\nBoom boom boom boom ........\nBoom boom boom boom ........\nBoom boom boom boom ........",
+    "peaks_s": [
+      0.065,
+      0.19,
+      0.315,
+      0.595,
+      2.065,
+      2.195,
+      2.315,
+      2.535,
+      4.065,
+      4.195,
+      4.315,
+      4.535,
+      6.065,
+      6.195,
+      6.315,
+      6.53
+    ],
+    "second_half_minus_first_db": [
+      -3.9000000953674316,
+      -3.799999952316284,
+      -3.799999952316284,
+      -3.799999952316284
+    ]
+  },
+  {
+    "condition": 1,
+    "seed": 75942,
+    "description": "Boom boom boom boom ........\nBoom boom boom boom ........\nBoom boom boom boom ........\nBoom boom boom boom ........",
+    "peaks_s": [
+      0.1,
+      2.1,
+      4.1,
+      6.16
+    ],
+    "second_half_minus_first_db": [
+      -30.100000381469727,
+      -30.299999237060547,
+      -30.200000762939453,
+      -31.600000381469727
+    ]
+  },
+  {
+    "condition": 2,
+    "seed": 75941,
+    "description": "둥둥둥둥 ————————\n둥둥둥둥 ————————\n둥둥둥둥 ————————\n둥둥둥둥 ————————",
+    "peaks_s": [
+      0.055,
+      0.44,
+      0.89,
+      1.415,
+      1.735,
+      2.12,
+      2.525,
+      2.92,
+      3.315,
+      3.775,
+      4.26,
+      4.73,
+      5.21,
+      5.52,
+      5.855,
+      6.295,
+      6.71,
+      7.11,
+      7.365,
+      7.65,
+      7.8
+    ],
+    "second_half_minus_first_db": [
+      -1.600000023841858,
+      -0.30000001192092896,
+      0.4000000059604645,
+      1.899999976158142
+    ]
+  },
+  {
+    "condition": 2,
+    "seed": 75942,
+    "description": "둥둥둥둥 ————————\n둥둥둥둥 ————————\n둥둥둥둥 ————————\n둥둥둥둥 ————————",
+    "peaks_s": [
+      0.09,
+      0.265,
+      0.44,
+      1.955,
+      2.36,
+      2.485,
+      3.99,
+      4.21,
+      4.415,
+      6.095,
+      6.22,
+      6.515
+    ],
+    "second_half_minus_first_db": [
+      -5.0,
+      -2.799999952316284,
+      -8.399999618530273,
+      -18.200000762939453
+    ]
+  },
+  {
+    "condition": 3,
+    "seed": 75941,
+    "description": "Four rapid consecutive kick drum hits, followed by complete silence.\nFour rapid consecutive kick drum hits, followed by complete silence.\nFour rapid consecutive kick drum hits, followed by complete silence.\nFour rapid consecutive kick drum hits, followed by complete silence.",
+    "peaks_s": [
+      0.195,
+      0.645,
+      4.49,
+      4.745
+    ],
+    "second_half_minus_first_db": [
+      -73.0999984741211,
+      4.900000095367432,
+      -73.5999984741211,
+      -0.0
+    ]
+  },
+  {
+    "condition": 3,
+    "seed": 75942,
+    "description": "Four rapid consecutive kick drum hits, followed by complete silence.\nFour rapid consecutive kick drum hits, followed by complete silence.\nFour rapid consecutive kick drum hits, followed by complete silence.\nFour rapid consecutive kick drum hits, followed by complete silence.",
+    "peaks_s": [
+      0.065,
+      0.185,
+      0.31,
+      2.065,
+      2.185,
+      2.31,
+      4.065,
+      4.185,
+      4.31,
+      6.065,
+      6.185,
+      6.31
+    ],
+    "second_half_minus_first_db": [
+      -74.0999984741211,
+      -73.9000015258789,
+      -73.9000015258789,
+      -74.19999694824219
+    ]
+  },
+  {
+    "condition": 4,
+    "seed": 75941,
+    "description": "Beatbox: Boom boom boom boom ........\nBeatbox: Boom boom boom boom ........\nBeatbox: Boom boom boom boom ........\nBeatbox: Boom boom boom boom ........",
+    "peaks_s": [
+      0.08,
+      0.425,
+      0.71,
+      1.01,
+      1.265,
+      2.125,
+      2.245,
+      2.445,
+      2.655,
+      2.89,
+      3.11,
+      3.305,
+      3.43,
+      3.805,
+      3.93,
+      4.485,
+      4.78,
+      4.975,
+      5.21,
+      5.94,
+      6.27,
+      6.49,
+      6.705,
+      6.925,
+      7.15,
+      7.375,
+      7.79
+    ],
+    "second_half_minus_first_db": [
+      -2.0,
+      0.6000000238418579,
+      -2.5,
+      0.5
+    ]
+  },
+  {
+    "condition": 4,
+    "seed": 75942,
+    "description": "Beatbox: Boom boom boom boom ........\nBeatbox: Boom boom boom boom ........\nBeatbox: Boom boom boom boom ........\nBeatbox: Boom boom boom boom ........",
+    "peaks_s": [
+      0.055,
+      0.26,
+      0.51,
+      0.755,
+      1.255,
+      1.515,
+      2.005,
+      2.255,
+      2.495,
+      2.755,
+      3.26,
+      3.515,
+      4.005,
+      4.255,
+      4.53,
+      4.755,
+      5.255,
+      5.52,
+      6.005,
+      6.255,
+      6.505,
+      6.755,
+      7.255,
+      7.495
+    ],
+    "second_half_minus_first_db": [
+      -2.5999999046325684,
+      -3.4000000953674316,
+      -3.299999952316284,
+      -4.199999809265137
+    ]
+  },
+  {
+    "condition": 5,
+    "seed": 75941,
+    "description": "Solo beatbox. Four rapid consecutive mouth kick sounds, followed by complete silence.\nSolo beatbox. Four rapid consecutive mouth kick sounds, followed by complete silence.\nSolo beatbox. Four rapid consecutive mouth kick sounds, followed by complete silence.\nSolo beatbox. Four rapid consecutive mouth kick sounds, followed by complete silence.",
+    "peaks_s": [
+      0.155,
+      0.305,
+      0.45,
+      0.605,
+      4.02,
+      4.19,
+      4.335,
+      4.49,
+      4.65
+    ],
+    "second_half_minus_first_db": [
+      -63.599998474121094,
+      33.900001525878906,
+      -64.4000015258789,
+      2.4000000953674316
+    ]
+  },
+  {
+    "condition": 5,
+    "seed": 75942,
+    "description": "Solo beatbox. Four rapid consecutive mouth kick sounds, followed by complete silence.\nSolo beatbox. Four rapid consecutive mouth kick sounds, followed by complete silence.\nSolo beatbox. Four rapid consecutive mouth kick sounds, followed by complete silence.\nSolo beatbox. Four rapid consecutive mouth kick sounds, followed by complete silence.",
+    "peaks_s": [
+      0.135,
+      0.375,
+      2.045,
+      2.165,
+      2.3,
+      4.16,
+      4.28,
+      6.04,
+      6.165,
+      6.29
+    ],
+    "second_half_minus_first_db": [
+      -41.0,
+      -33.900001525878906,
+      -29.700000762939453,
+      -40.0
+    ]
+  }
+]
