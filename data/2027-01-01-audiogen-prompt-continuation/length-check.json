@@ -1,0 +1,52 @@
+{
+  "AudioGen-A2-48s": {
+    "source_wav_sha256": "c33fc058264e44d89ff0b74def64df7fb99bd53540bd5316606198b3605c51bd",
+    "sample_rate": 48000,
+    "channels": 2,
+    "duration_seconds": 48.0,
+    "rms_dbfs": -14.53,
+    "four_second_rms_dbfs": [
+      -14.01,
+      -14.04,
+      -14.39,
+      -14.43,
+      -14.44,
+      -14.86,
+      -14.51,
+      -14.61,
+      -14.91,
+      -14.66,
+      -14.58,
+      -15.0
+    ]
+  },
+  "AudioGen-A2-Length-Check": {
+    "source_wav_sha256": "47a65042448f478bff8c08c77d76fb2a0178da7ddc8d1d7ef4421aabdc96bec6",
+    "sample_rate": 48000,
+    "channels": 2,
+    "duration_seconds": 76.0,
+    "rms_dbfs": -15.2,
+    "four_second_rms_dbfs": [
+      -15.32,
+      -14.25,
+      -17.27,
+      -15.14,
+      -14.37,
+      -16.28,
+      -16.63,
+      -16.26,
+      -15.39,
+      -14.81,
+      -16.16,
+      -15.18,
+      -18.36,
+      -14.01,
+      -14.04,
+      -14.39,
+      -14.43,
+      -14.44,
+      -14.86
+    ]
+  },
+  "length_check_first_24s_identical_to_music_A2": true
+}

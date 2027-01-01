@@ -1,0 +1,24 @@
+{
+  "tool": "OpenAI Sound / generate_audio",
+  "seconds": 4.5,
+  "sampling": "default",
+  "seeds": [
+    71931,
+    71932
+  ],
+  "caption_descriptions": {
+    "A": "Isolated sound effect, no music or speech. A close-recorded rubber squeegee scraping across damp glass. A low-mid grainy rasp with thin high squeaks, irregular stick-slip pulses, two brief catches and releases during one continuous drag, tapering to a short dry stop.",
+    "B": "Isolated sound effect, no music or speech. A rubber squeegee struggles to cross damp glass, like a sticky tongue trying to peel itself free. It keeps dragging, catches twice as if held back, then suddenly slips free and comes to rest.",
+    "C": "Isolated sound effect, no music or speech. Close-up of a hand pulling a black rubber squeegee across a thin film of water on a glass pane. The blade bends as it moves, sticks in two places, straightens abruptly, then stops at the edge."
+  },
+  "reel_order": [
+    "A1",
+    "B1",
+    "C1",
+    "A2",
+    "B2",
+    "C2"
+  ],
+  "processing": "Each stereo take scaled by the smaller of gain for -30 dBFS whole-file RMS and gain for -1 dBFS sample peak. One second of digital silence between takes. No other processing to WAV. MP3 VBR quality 2. Fixed seeds do not guarantee identical output.",
+  "measurement": "RMS and peak over both channels; power-weighted centroid from per-channel Welch PSD averaged across channels, 2048-sample windows, SciPy defaults. Measurements are not listening judgments."
+}

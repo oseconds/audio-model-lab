@@ -13,3 +13,6 @@
 .local/
 scratch/
 __pycache__/
+
+# Authorized listening copies for the 2027-01-01 AudioGen study only
+!data/2027-01-01-audiogen-prompt-continuation/audio/*.mp3

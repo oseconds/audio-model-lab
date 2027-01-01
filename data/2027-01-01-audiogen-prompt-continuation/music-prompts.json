@@ -1,0 +1,22 @@
+{
+  "tool": "OpenAI Sound generate_audio",
+  "seconds": 24,
+  "seeds": [
+    71941,
+    71942
+  ],
+  "sampling": "default",
+  "caption_descriptions": {
+    "A": "Original instrumental music cue for an audiovisual installation. No vocals, dialogue or literal environmental sound effects. Experimental breakbeat IDM with dub-influenced space, 160 BPM, 4/4, D minor. Chopped syncopated break drums with a punchy kick and dry snare, deep sine sub-bass, sparse filtered minor-key synth chords and short metallic FM plucks with a tempo-synced dub delay. Structure the 24 seconds as four bars of sparse drums and bass, four bars adding the chords, four bars with denser drum edits and plucks, then four bars stripping back to a clean ending. Precise, spacious, restrained and rhythmically intricate.",
+    "B": "Original instrumental music cue for an audiovisual installation. No vocals, dialogue or literal environmental sound effects. Music for someone waiting alone for the last train, feeling calm but alert. The wait grows increasingly uneasy, then there is a brief rush of anticipation as the train arrives. The tension releases as the train leaves, leaving a quiet sense of distance. Let the music develop from restraint through a short peak and settle naturally by the end.",
+    "C": "Original instrumental music cue for an audiovisual installation. No vocals, dialogue or literal environmental sound effects. A wide shot of an empty underground platform after midnight. A red signal glows above the dark tunnel. The camera slowly moves toward the platform edge. A tiny white light appears deep in the tunnel and grows brighter. The train emerges, fills the frame for a moment, then slips away into the dark. The camera holds on the empty platform and the red signal again."
+  },
+  "order": [
+    "A1",
+    "B1",
+    "C1",
+    "A2",
+    "B2",
+    "C2"
+  ]
+}

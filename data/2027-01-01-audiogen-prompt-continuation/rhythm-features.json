@@ -1,0 +1,1511 @@
+{
+  "settings": {
+    "sample_rate": 24000,
+    "nfft": 2048,
+    "hop": 240,
+    "dt": 0.01,
+    "hpss_median": 17,
+    "onset_tolerance_seconds": 0.03,
+    "event_detection": "3-frame median; height=max(median+3MAD, 8% max); prominence=max(1.5MAD, 5% max); distance 60ms; omit 100ms edges"
+  },
+  "summaries": {
+    "O": {
+      "stereo_rms_dbfs": -15.32,
+      "mid_rms_dbfs": -15.4,
+      "side_energy_pct": 1.85,
+      "bands": {
+        "bass": {
+          "stereo_energy_pct": 92.0233,
+          "mid_retained_pct": 99.96
+        },
+        "lowmid": {
+          "stereo_energy_pct": 6.4865,
+          "mid_retained_pct": 73.68
+        },
+        "mid": {
+          "stereo_energy_pct": 0.8654,
+          "mid_retained_pct": 98.83
+        },
+        "high": {
+          "stereo_energy_pct": 0.4816,
+          "mid_retained_pct": 85.26
+        }
+      }
+    },
+    "A": {
+      "stereo_rms_dbfs": -15.46,
+      "mid_rms_dbfs": -15.6,
+      "side_energy_pct": 3.25,
+      "bands": {
+        "bass": {
+          "stereo_energy_pct": 83.3618,
+          "mid_retained_pct": 99.92
+        },
+        "lowmid": {
+          "stereo_energy_pct": 13.394,
+          "mid_retained_pct": 76.62
+        },
+        "mid": {
+          "stereo_energy_pct": 2.1765,
+          "mid_retained_pct": 99.13
+        },
+        "high": {
+          "stereo_energy_pct": 0.9268,
+          "mid_retained_pct": 96.76
+        }
+      }
+    },
+    "B": {
+      "stereo_rms_dbfs": -15.37,
+      "mid_rms_dbfs": -15.52,
+      "side_energy_pct": 3.31,
+      "bands": {
+        "bass": {
+          "stereo_energy_pct": 83.5233,
+          "mid_retained_pct": 99.92
+        },
+        "lowmid": {
+          "stereo_energy_pct": 13.3592,
+          "mid_retained_pct": 76.07
+        },
+        "mid": {
+          "stereo_energy_pct": 2.0795,
+          "mid_retained_pct": 98.99
+        },
+        "high": {
+          "stereo_energy_pct": 0.9062,
+          "mid_retained_pct": 97.15
+        }
+      }
+    },
+    "C": {
+      "stereo_rms_dbfs": -16.7,
+      "mid_rms_dbfs": -17.23,
+      "side_energy_pct": 11.49,
+      "bands": {
+        "bass": {
+          "stereo_energy_pct": 45.4341,
+          "mid_retained_pct": 99.83
+        },
+        "lowmid": {
+          "stereo_energy_pct": 46.8045,
+          "mid_retained_pct": 77.04
+        },
+        "mid": {
+          "stereo_energy_pct": 6.235,
+          "mid_retained_pct": 90.42
+        },
+        "high": {
+          "stereo_energy_pct": 1.4314,
+          "mid_retained_pct": 95.74
+        }
+      }
+    }
+  },
+  "pairs": {
+    "mid/raw/high": {
+      "OA": {
+        "corr": 0.825,
+        "onsets": [
+          164,
+          169
+        ],
+        "matches_30ms": 144,
+        "f1": 0.865
+      },
+      "OB": {
+        "corr": 0.834,
+        "onsets": [
+          164,
+          179
+        ],
+        "matches_30ms": 151,
+        "f1": 0.88
+      },
+      "OC": {
+        "corr": 0.832,
+        "onsets": [
+          164,
+          155
+        ],
+        "matches_30ms": 141,
+        "f1": 0.884
+      },
+      "AB": {
+        "corr": 0.986,
+        "onsets": [
+          169,
+          179
+        ],
+        "matches_30ms": 167,
+        "f1": 0.96
+      },
+      "AC": {
+        "corr": 0.972,
+        "onsets": [
+          169,
+          155
+        ],
+        "matches_30ms": 148,
+        "f1": 0.914
+      },
+      "BC": {
+        "corr": 0.983,
+        "onsets": [
+          179,
+          155
+        ],
+        "matches_30ms": 151,
+        "f1": 0.904
+      }
+    },
+    "mid/perc/all": {
+      "OA": {
+        "corr": 0.798,
+        "onsets": [
+          159,
+          185
+        ],
+        "matches_30ms": 151,
+        "f1": 0.878
+      },
+      "OB": {
+        "corr": 0.812,
+        "onsets": [
+          159,
+          178
+        ],
+        "matches_30ms": 148,
+        "f1": 0.878
+      },
+      "OC": {
+        "corr": 0.816,
+        "onsets": [
+          159,
+          164
+        ],
+        "matches_30ms": 142,
+        "f1": 0.879
+      },
+      "AB": {
+        "corr": 0.982,
+        "onsets": [
+          185,
+          178
+        ],
+        "matches_30ms": 177,
+        "f1": 0.975
+      },
+      "AC": {
+        "corr": 0.97,
+        "onsets": [
+          185,
+          164
+        ],
+        "matches_30ms": 159,
+        "f1": 0.911
+      },
+      "BC": {
+        "corr": 0.985,
+        "onsets": [
+          178,
+          164
+        ],
+        "matches_30ms": 159,
+        "f1": 0.93
+      }
+    },
+    "mid/perc/high": {
+      "OA": {
+        "corr": 0.823,
+        "onsets": [
+          161,
+          186
+        ],
+        "matches_30ms": 153,
+        "f1": 0.882
+      },
+      "OB": {
+        "corr": 0.835,
+        "onsets": [
+          161,
+          185
+        ],
+        "matches_30ms": 154,
+        "f1": 0.89
+      },
+      "OC": {
+        "corr": 0.835,
+        "onsets": [
+          161,
+          161
+        ],
+        "matches_30ms": 141,
+        "f1": 0.876
+      },
+      "AB": {
+        "corr": 0.984,
+        "onsets": [
+          186,
+          185
+        ],
+        "matches_30ms": 184,
+        "f1": 0.992
+      },
+      "AC": {
+        "corr": 0.974,
+        "onsets": [
+          186,
+          161
+        ],
+        "matches_30ms": 156,
+        "f1": 0.899
+      },
+      "BC": {
+        "corr": 0.987,
+        "onsets": [
+          185,
+          161
+        ],
+        "matches_30ms": 157,
+        "f1": 0.908
+      }
+    },
+    "mid/raw/bass": {
+      "OA": {
+        "corr": 0.709,
+        "onsets": [
+          61,
+          80
+        ],
+        "matches_30ms": 42,
+        "f1": 0.596
+      },
+      "OB": {
+        "corr": 0.735,
+        "onsets": [
+          61,
+          77
+        ],
+        "matches_30ms": 44,
+        "f1": 0.638
+      },
+      "OC": {
+        "corr": 0.603,
+        "onsets": [
+          61,
+          82
+        ],
+        "matches_30ms": 42,
+        "f1": 0.587
+      },
+      "AB": {
+        "corr": 0.919,
+        "onsets": [
+          80,
+          77
+        ],
+        "matches_30ms": 73,
+        "f1": 0.93
+      },
+      "AC": {
+        "corr": 0.708,
+        "onsets": [
+          80,
+          82
+        ],
+        "matches_30ms": 62,
+        "f1": 0.765
+      },
+      "BC": {
+        "corr": 0.713,
+        "onsets": [
+          77,
+          82
+        ],
+        "matches_30ms": 63,
+        "f1": 0.792
+      }
+    },
+    "stereo/raw/high": {
+      "OA": {
+        "corr": 0.842,
+        "onsets": [
+          165,
+          179
+        ],
+        "matches_30ms": 148,
+        "f1": 0.86
+      },
+      "OB": {
+        "corr": 0.847,
+        "onsets": [
+          165,
+          185
+        ],
+        "matches_30ms": 155,
+        "f1": 0.886
+      },
+      "OC": {
+        "corr": 0.841,
+        "onsets": [
+          165,
+          158
+        ],
+        "matches_30ms": 143,
+        "f1": 0.885
+      },
+      "AB": {
+        "corr": 0.986,
+        "onsets": [
+          179,
+          185
+        ],
+        "matches_30ms": 177,
+        "f1": 0.973
+      },
+      "AC": {
+        "corr": 0.971,
+        "onsets": [
+          179,
+          158
+        ],
+        "matches_30ms": 150,
+        "f1": 0.89
+      },
+      "BC": {
+        "corr": 0.982,
+        "onsets": [
+          185,
+          158
+        ],
+        "matches_30ms": 155,
+        "f1": 0.904
+      }
+    },
+    "stereo/perc/all": {
+      "OA": {
+        "corr": 0.819,
+        "onsets": [
+          159,
+          184
+        ],
+        "matches_30ms": 150,
+        "f1": 0.875
+      },
+      "OB": {
+        "corr": 0.832,
+        "onsets": [
+          159,
+          177
+        ],
+        "matches_30ms": 147,
+        "f1": 0.875
+      },
+      "OC": {
+        "corr": 0.832,
+        "onsets": [
+          159,
+          166
+        ],
+        "matches_30ms": 142,
+        "f1": 0.874
+      },
+      "AB": {
+        "corr": 0.982,
+        "onsets": [
+          184,
+          177
+        ],
+        "matches_30ms": 176,
+        "f1": 0.975
+      },
+      "AC": {
+        "corr": 0.969,
+        "onsets": [
+          184,
+          166
+        ],
+        "matches_30ms": 159,
+        "f1": 0.909
+      },
+      "BC": {
+        "corr": 0.984,
+        "onsets": [
+          177,
+          166
+        ],
+        "matches_30ms": 158,
+        "f1": 0.921
+      }
+    },
+    "stereo/perc/high": {
+      "OA": {
+        "corr": 0.837,
+        "onsets": [
+          162,
+          185
+        ],
+        "matches_30ms": 152,
+        "f1": 0.876
+      },
+      "OB": {
+        "corr": 0.846,
+        "onsets": [
+          162,
+          186
+        ],
+        "matches_30ms": 155,
+        "f1": 0.891
+      },
+      "OC": {
+        "corr": 0.842,
+        "onsets": [
+          162,
+          159
+        ],
+        "matches_30ms": 142,
+        "f1": 0.885
+      },
+      "AB": {
+        "corr": 0.983,
+        "onsets": [
+          185,
+          186
+        ],
+        "matches_30ms": 183,
+        "f1": 0.987
+      },
+      "AC": {
+        "corr": 0.973,
+        "onsets": [
+          185,
+          159
+        ],
+        "matches_30ms": 153,
+        "f1": 0.89
+      },
+      "BC": {
+        "corr": 0.987,
+        "onsets": [
+          186,
+          159
+        ],
+        "matches_30ms": 155,
+        "f1": 0.899
+      }
+    },
+    "stereo/raw/bass": {
+      "OA": {
+        "corr": 0.715,
+        "onsets": [
+          60,
+          81
+        ],
+        "matches_30ms": 44,
+        "f1": 0.624
+      },
+      "OB": {
+        "corr": 0.741,
+        "onsets": [
+          60,
+          76
+        ],
+        "matches_30ms": 41,
+        "f1": 0.603
+      },
+      "OC": {
+        "corr": 0.615,
+        "onsets": [
+          60,
+          83
+        ],
+        "matches_30ms": 44,
+        "f1": 0.615
+      },
+      "AB": {
+        "corr": 0.921,
+        "onsets": [
+          81,
+          76
+        ],
+        "matches_30ms": 73,
+        "f1": 0.93
+      },
+      "AC": {
+        "corr": 0.721,
+        "onsets": [
+          81,
+          83
+        ],
+        "matches_30ms": 63,
+        "f1": 0.768
+      },
+      "BC": {
+        "corr": 0.725,
+        "onsets": [
+          76,
+          83
+        ],
+        "matches_30ms": 63,
+        "f1": 0.792
+      }
+    }
+  },
+  "tail_head": {
+    "mid/raw/high": {
+      "A": {
+        "corr": 0.974,
+        "onsets": [
+          40,
+          37
+        ],
+        "matches_30ms": 35,
+        "f1": 0.909
+      },
+      "B": {
+        "corr": 0.975,
+        "onsets": [
+          40,
+          44
+        ],
+        "matches_30ms": 39,
+        "f1": 0.929
+      },
+      "C": {
+        "corr": 0.968,
+        "onsets": [
+          40,
+          40
+        ],
+        "matches_30ms": 36,
+        "f1": 0.9
+      }
+    },
+    "mid/perc/all": {
+      "A": {
+        "corr": 0.972,
+        "onsets": [
+          43,
+          45
+        ],
+        "matches_30ms": 42,
+        "f1": 0.955
+      },
+      "B": {
+        "corr": 0.972,
+        "onsets": [
+          43,
+          46
+        ],
+        "matches_30ms": 43,
+        "f1": 0.966
+      },
+      "C": {
+        "corr": 0.964,
+        "onsets": [
+          43,
+          40
+        ],
+        "matches_30ms": 37,
+        "f1": 0.892
+      }
+    },
+    "mid/perc/high": {
+      "A": {
+        "corr": 0.974,
+        "onsets": [
+          44,
+          46
+        ],
+        "matches_30ms": 44,
+        "f1": 0.978
+      },
+      "B": {
+        "corr": 0.975,
+        "onsets": [
+          44,
+          46
+        ],
+        "matches_30ms": 44,
+        "f1": 0.978
+      },
+      "C": {
+        "corr": 0.968,
+        "onsets": [
+          44,
+          41
+        ],
+        "matches_30ms": 38,
+        "f1": 0.894
+      }
+    },
+    "mid/raw/bass": {
+      "A": {
+        "corr": 0.915,
+        "onsets": [
+          18,
+          19
+        ],
+        "matches_30ms": 16,
+        "f1": 0.865
+      },
+      "B": {
+        "corr": 0.915,
+        "onsets": [
+          18,
+          20
+        ],
+        "matches_30ms": 17,
+        "f1": 0.895
+      },
+      "C": {
+        "corr": 0.785,
+        "onsets": [
+          18,
+          19
+        ],
+        "matches_30ms": 13,
+        "f1": 0.703
+      }
+    },
+    "stereo/raw/high": {
+      "A": {
+        "corr": 0.972,
+        "onsets": [
+          43,
+          43
+        ],
+        "matches_30ms": 41,
+        "f1": 0.953
+      },
+      "B": {
+        "corr": 0.975,
+        "onsets": [
+          43,
+          46
+        ],
+        "matches_30ms": 43,
+        "f1": 0.966
+      },
+      "C": {
+        "corr": 0.967,
+        "onsets": [
+          43,
+          41
+        ],
+        "matches_30ms": 37,
+        "f1": 0.881
+      }
+    },
+    "stereo/perc/all": {
+      "A": {
+        "corr": 0.972,
+        "onsets": [
+          44,
+          46
+        ],
+        "matches_30ms": 44,
+        "f1": 0.978
+      },
+      "B": {
+        "corr": 0.972,
+        "onsets": [
+          44,
+          46
+        ],
+        "matches_30ms": 44,
+        "f1": 0.978
+      },
+      "C": {
+        "corr": 0.962,
+        "onsets": [
+          44,
+          40
+        ],
+        "matches_30ms": 38,
+        "f1": 0.905
+      }
+    },
+    "stereo/perc/high": {
+      "A": {
+        "corr": 0.972,
+        "onsets": [
+          44,
+          46
+        ],
+        "matches_30ms": 44,
+        "f1": 0.978
+      },
+      "B": {
+        "corr": 0.974,
+        "onsets": [
+          44,
+          46
+        ],
+        "matches_30ms": 44,
+        "f1": 0.978
+      },
+      "C": {
+        "corr": 0.966,
+        "onsets": [
+          44,
+          40
+        ],
+        "matches_30ms": 38,
+        "f1": 0.905
+      }
+    },
+    "stereo/raw/bass": {
+      "A": {
+        "corr": 0.922,
+        "onsets": [
+          19,
+          20
+        ],
+        "matches_30ms": 18,
+        "f1": 0.923
+      },
+      "B": {
+        "corr": 0.922,
+        "onsets": [
+          19,
+          19
+        ],
+        "matches_30ms": 18,
+        "f1": 0.947
+      },
+      "C": {
+        "corr": 0.798,
+        "onsets": [
+          19,
+          18
+        ],
+        "matches_30ms": 14,
+        "f1": 0.757
+      }
+    }
+  },
+  "periodicity": {
+    "mid/raw/high": {
+      "O": {
+        "at_160beat": 0.325,
+        "at_160eighth": 0.306,
+        "peaks_lag_sec_strength": [
+          [
+            0.56,
+            0.405
+          ],
+          [
+            0.94,
+            0.393
+          ],
+          [
+            0.75,
+            0.331
+          ],
+          [
+            0.37,
+            0.327
+          ]
+        ]
+      },
+      "A": {
+        "at_160beat": 0.236,
+        "at_160eighth": 0.224,
+        "peaks_lag_sec_strength": [
+          [
+            0.56,
+            0.342
+          ],
+          [
+            0.94,
+            0.311
+          ],
+          [
+            0.66,
+            0.283
+          ],
+          [
+            0.84,
+            0.277
+          ]
+        ]
+      },
+      "B": {
+        "at_160beat": 0.226,
+        "at_160eighth": 0.226,
+        "peaks_lag_sec_strength": [
+          [
+            0.56,
+            0.345
+          ],
+          [
+            0.94,
+            0.307
+          ],
+          [
+            0.66,
+            0.294
+          ],
+          [
+            0.84,
+            0.281
+          ]
+        ]
+      },
+      "C": {
+        "at_160beat": 0.21,
+        "at_160eighth": 0.199,
+        "peaks_lag_sec_strength": [
+          [
+            0.56,
+            0.346
+          ],
+          [
+            0.94,
+            0.302
+          ],
+          [
+            0.66,
+            0.278
+          ],
+          [
+            0.84,
+            0.27
+          ]
+        ]
+      }
+    },
+    "mid/perc/all": {
+      "O": {
+        "at_160beat": 0.294,
+        "at_160eighth": 0.251,
+        "peaks_lag_sec_strength": [
+          [
+            0.56,
+            0.43
+          ],
+          [
+            0.94,
+            0.405
+          ],
+          [
+            0.28,
+            0.327
+          ],
+          [
+            0.37,
+            0.295
+          ]
+        ]
+      },
+      "A": {
+        "at_160beat": 0.229,
+        "at_160eighth": 0.196,
+        "peaks_lag_sec_strength": [
+          [
+            0.56,
+            0.386
+          ],
+          [
+            0.94,
+            0.356
+          ],
+          [
+            0.28,
+            0.326
+          ],
+          [
+            0.84,
+            0.294
+          ]
+        ]
+      },
+      "B": {
+        "at_160beat": 0.221,
+        "at_160eighth": 0.187,
+        "peaks_lag_sec_strength": [
+          [
+            0.56,
+            0.391
+          ],
+          [
+            0.94,
+            0.353
+          ],
+          [
+            0.28,
+            0.329
+          ],
+          [
+            0.66,
+            0.297
+          ]
+        ]
+      },
+      "C": {
+        "at_160beat": 0.208,
+        "at_160eighth": 0.173,
+        "peaks_lag_sec_strength": [
+          [
+            0.56,
+            0.368
+          ],
+          [
+            0.94,
+            0.333
+          ],
+          [
+            0.28,
+            0.304
+          ],
+          [
+            0.84,
+            0.284
+          ]
+        ]
+      }
+    },
+    "mid/perc/high": {
+      "O": {
+        "at_160beat": 0.328,
+        "at_160eighth": 0.307,
+        "peaks_lag_sec_strength": [
+          [
+            0.56,
+            0.413
+          ],
+          [
+            0.94,
+            0.4
+          ],
+          [
+            0.38,
+            0.328
+          ],
+          [
+            0.75,
+            0.326
+          ]
+        ]
+      },
+      "A": {
+        "at_160beat": 0.247,
+        "at_160eighth": 0.232,
+        "peaks_lag_sec_strength": [
+          [
+            0.56,
+            0.358
+          ],
+          [
+            0.94,
+            0.326
+          ],
+          [
+            0.66,
+            0.28
+          ],
+          [
+            0.84,
+            0.278
+          ]
+        ]
+      },
+      "B": {
+        "at_160beat": 0.238,
+        "at_160eighth": 0.234,
+        "peaks_lag_sec_strength": [
+          [
+            0.56,
+            0.364
+          ],
+          [
+            0.94,
+            0.326
+          ],
+          [
+            0.66,
+            0.294
+          ],
+          [
+            0.84,
+            0.283
+          ]
+        ]
+      },
+      "C": {
+        "at_160beat": 0.223,
+        "at_160eighth": 0.211,
+        "peaks_lag_sec_strength": [
+          [
+            0.56,
+            0.362
+          ],
+          [
+            0.94,
+            0.316
+          ],
+          [
+            0.66,
+            0.28
+          ],
+          [
+            0.84,
+            0.275
+          ]
+        ]
+      }
+    },
+    "mid/raw/bass": {
+      "O": {
+        "at_160beat": -0.027,
+        "at_160eighth": 0.033,
+        "peaks_lag_sec_strength": [
+          [
+            0.28,
+            0.262
+          ],
+          [
+            1.22,
+            0.221
+          ],
+          [
+            0.56,
+            0.158
+          ],
+          [
+            0.94,
+            0.126
+          ]
+        ]
+      },
+      "A": {
+        "at_160beat": -0.052,
+        "at_160eighth": 0.004,
+        "peaks_lag_sec_strength": [
+          [
+            0.27,
+            0.322
+          ],
+          [
+            1.49,
+            0.309
+          ],
+          [
+            1.22,
+            0.24
+          ],
+          [
+            0.56,
+            0.179
+          ]
+        ]
+      },
+      "B": {
+        "at_160beat": -0.059,
+        "at_160eighth": -0.02,
+        "peaks_lag_sec_strength": [
+          [
+            0.27,
+            0.332
+          ],
+          [
+            1.22,
+            0.247
+          ],
+          [
+            0.56,
+            0.16
+          ],
+          [
+            0.95,
+            0.144
+          ]
+        ]
+      },
+      "C": {
+        "at_160beat": -0.047,
+        "at_160eighth": -0.043,
+        "peaks_lag_sec_strength": [
+          [
+            0.28,
+            0.402
+          ],
+          [
+            1.21,
+            0.321
+          ],
+          [
+            0.94,
+            0.232
+          ],
+          [
+            0.56,
+            0.208
+          ]
+        ]
+      }
+    },
+    "stereo/raw/high": {
+      "O": {
+        "at_160beat": 0.363,
+        "at_160eighth": 0.333,
+        "peaks_lag_sec_strength": [
+          [
+            0.56,
+            0.428
+          ],
+          [
+            0.94,
+            0.422
+          ],
+          [
+            0.75,
+            0.376
+          ],
+          [
+            0.38,
+            0.363
+          ]
+        ]
+      },
+      "A": {
+        "at_160beat": 0.263,
+        "at_160eighth": 0.244,
+        "peaks_lag_sec_strength": [
+          [
+            0.56,
+            0.365
+          ],
+          [
+            0.94,
+            0.332
+          ],
+          [
+            0.28,
+            0.289
+          ],
+          [
+            0.66,
+            0.28
+          ]
+        ]
+      },
+      "B": {
+        "at_160beat": 0.251,
+        "at_160eighth": 0.247,
+        "peaks_lag_sec_strength": [
+          [
+            0.56,
+            0.364
+          ],
+          [
+            0.94,
+            0.326
+          ],
+          [
+            0.66,
+            0.295
+          ],
+          [
+            0.28,
+            0.292
+          ]
+        ]
+      },
+      "C": {
+        "at_160beat": 0.236,
+        "at_160eighth": 0.222,
+        "peaks_lag_sec_strength": [
+          [
+            0.56,
+            0.364
+          ],
+          [
+            0.94,
+            0.318
+          ],
+          [
+            0.66,
+            0.281
+          ],
+          [
+            0.28,
+            0.276
+          ]
+        ]
+      }
+    },
+    "stereo/perc/all": {
+      "O": {
+        "at_160beat": 0.321,
+        "at_160eighth": 0.276,
+        "peaks_lag_sec_strength": [
+          [
+            0.56,
+            0.443
+          ],
+          [
+            0.94,
+            0.425
+          ],
+          [
+            0.38,
+            0.321
+          ],
+          [
+            0.28,
+            0.302
+          ]
+        ]
+      },
+      "A": {
+        "at_160beat": 0.248,
+        "at_160eighth": 0.209,
+        "peaks_lag_sec_strength": [
+          [
+            0.56,
+            0.402
+          ],
+          [
+            0.94,
+            0.37
+          ],
+          [
+            0.28,
+            0.342
+          ],
+          [
+            0.84,
+            0.294
+          ]
+        ]
+      },
+      "B": {
+        "at_160beat": 0.239,
+        "at_160eighth": 0.203,
+        "peaks_lag_sec_strength": [
+          [
+            0.56,
+            0.405
+          ],
+          [
+            0.94,
+            0.365
+          ],
+          [
+            0.28,
+            0.344
+          ],
+          [
+            0.66,
+            0.299
+          ]
+        ]
+      },
+      "C": {
+        "at_160beat": 0.227,
+        "at_160eighth": 0.192,
+        "peaks_lag_sec_strength": [
+          [
+            0.56,
+            0.379
+          ],
+          [
+            0.94,
+            0.342
+          ],
+          [
+            0.28,
+            0.315
+          ],
+          [
+            0.66,
+            0.287
+          ]
+        ]
+      }
+    },
+    "stereo/perc/high": {
+      "O": {
+        "at_160beat": 0.365,
+        "at_160eighth": 0.338,
+        "peaks_lag_sec_strength": [
+          [
+            0.56,
+            0.434
+          ],
+          [
+            0.94,
+            0.43
+          ],
+          [
+            0.75,
+            0.371
+          ],
+          [
+            0.38,
+            0.365
+          ]
+        ]
+      },
+      "A": {
+        "at_160beat": 0.275,
+        "at_160eighth": 0.252,
+        "peaks_lag_sec_strength": [
+          [
+            0.56,
+            0.381
+          ],
+          [
+            0.94,
+            0.347
+          ],
+          [
+            0.28,
+            0.291
+          ],
+          [
+            0.75,
+            0.291
+          ]
+        ]
+      },
+      "B": {
+        "at_160beat": 0.263,
+        "at_160eighth": 0.255,
+        "peaks_lag_sec_strength": [
+          [
+            0.56,
+            0.383
+          ],
+          [
+            0.94,
+            0.344
+          ],
+          [
+            0.28,
+            0.297
+          ],
+          [
+            0.66,
+            0.295
+          ]
+        ]
+      },
+      "C": {
+        "at_160beat": 0.248,
+        "at_160eighth": 0.235,
+        "peaks_lag_sec_strength": [
+          [
+            0.56,
+            0.379
+          ],
+          [
+            0.94,
+            0.33
+          ],
+          [
+            0.28,
+            0.284
+          ],
+          [
+            0.66,
+            0.284
+          ]
+        ]
+      }
+    },
+    "stereo/raw/bass": {
+      "O": {
+        "at_160beat": -0.029,
+        "at_160eighth": 0.032,
+        "peaks_lag_sec_strength": [
+          [
+            0.28,
+            0.263
+          ],
+          [
+            1.22,
+            0.223
+          ],
+          [
+            0.56,
+            0.161
+          ],
+          [
+            0.94,
+            0.127
+          ]
+        ]
+      },
+      "A": {
+        "at_160beat": -0.048,
+        "at_160eighth": 0.006,
+        "peaks_lag_sec_strength": [
+          [
+            0.28,
+            0.331
+          ],
+          [
+            1.49,
+            0.319
+          ],
+          [
+            1.22,
+            0.244
+          ],
+          [
+            0.56,
+            0.184
+          ]
+        ]
+      },
+      "B": {
+        "at_160beat": -0.056,
+        "at_160eighth": -0.018,
+        "peaks_lag_sec_strength": [
+          [
+            0.27,
+            0.339
+          ],
+          [
+            1.22,
+            0.252
+          ],
+          [
+            0.56,
+            0.163
+          ],
+          [
+            0.95,
+            0.149
+          ]
+        ]
+      },
+      "C": {
+        "at_160beat": -0.049,
+        "at_160eighth": -0.047,
+        "peaks_lag_sec_strength": [
+          [
+            0.28,
+            0.41
+          ],
+          [
+            1.21,
+            0.329
+          ],
+          [
+            0.94,
+            0.233
+          ],
+          [
+            0.56,
+            0.214
+          ]
+        ]
+      }
+    }
+  }
+}

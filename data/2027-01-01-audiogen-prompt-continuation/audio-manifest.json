@@ -1,0 +1,93 @@
+[
+  {
+    "file": "audio/AudioGen-Prompt-Comparison.mp3",
+    "sha256": "8d06bf4aaf95e0f579af62b271b89adc698432ce67ab2efb3f3ca9166f1ea6f0",
+    "format": {
+      "duration": "32.040000",
+      "bit_rate": "185712"
+    },
+    "stream": {
+      "codec_name": "mp3",
+      "sample_rate": "48000",
+      "channels": 2
+    }
+  },
+  {
+    "file": "audio/AudioGen-Music-Comparison.mp3",
+    "sha256": "300f1828ed0746c8d50dfef7678197f168de1f9216b328ba3d0cbd3d6b8ab947",
+    "format": {
+      "duration": "154.032000",
+      "bit_rate": "149614"
+    },
+    "stream": {
+      "codec_name": "mp3",
+      "sample_rate": "48000",
+      "channels": 2
+    }
+  },
+  {
+    "file": "audio/AudioGen-A2-48s.mp3",
+    "sha256": "0da085692b05f0f02565f343f51e81f7fe08809334c12824eff53738d87b380f",
+    "format": {
+      "duration": "48.024000",
+      "bit_rate": "180333"
+    },
+    "stream": {
+      "codec_name": "mp3",
+      "sample_rate": "48000",
+      "channels": 2
+    }
+  },
+  {
+    "file": "audio/AudioGen-A2-Length-Check.mp3",
+    "sha256": "73b5282adeb02b60357df698863f9712a05a4b7b8833629bca209c4d5d2571b5",
+    "format": {
+      "duration": "76.032000",
+      "bit_rate": "167686"
+    },
+    "stream": {
+      "codec_name": "mp3",
+      "sample_rate": "48000",
+      "channels": 2
+    }
+  },
+  {
+    "file": "audio/AudioGen-Extend-A-Repeat.mp3",
+    "sha256": "a78a485ca3a3744e1f717222bd41aa0c5cb449a0ce48b0949f9450307db48d26",
+    "format": {
+      "duration": "48.024000",
+      "bit_rate": "186677"
+    },
+    "stream": {
+      "codec_name": "mp3",
+      "sample_rate": "48000",
+      "channels": 2
+    }
+  },
+  {
+    "file": "audio/AudioGen-Extend-B-Continue.mp3",
+    "sha256": "ed874f7bf8f38df955dd8c94f19f74b54fcd4fdf2dc525d9b3ec4eef3f73ca54",
+    "format": {
+      "duration": "48.024000",
+      "bit_rate": "186701"
+    },
+    "stream": {
+      "codec_name": "mp3",
+      "sample_rate": "48000",
+      "channels": 2
+    }
+  },
+  {
+    "file": "audio/AudioGen-Extend-C-Waltz.mp3",
+    "sha256": "4eb1fb3ccf9ae73fd224ad911ea6dd381c417627271715542798346ec5740ee5",
+    "format": {
+      "duration": "48.024000",
+      "bit_rate": "191803"
+    },
+    "stream": {
+      "codec_name": "mp3",
+      "sample_rate": "48000",
+      "channels": 2
+    }
+  }
+]

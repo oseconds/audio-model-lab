@@ -1,0 +1,139 @@
+{
+  "original_tail_0_5s": {
+    "rms_dbfs": -15.67,
+    "centroid_hz": 230,
+    "below_120hz_pct": 90.2,
+    "strongest_peaks": [
+      "73.2 Hz D2",
+      "328.1 Hz E4",
+      "219.7 Hz A3"
+    ]
+  },
+  "extensions": {
+    "A": {
+      "full": {
+        "rms_dbfs": -15.46,
+        "centroid_hz": 182,
+        "below_120hz_pct": 81.9,
+        "strongest_peaks": [
+          "73.2 Hz D2",
+          "123.0 Hz B2",
+          "105.5 Hz Ab2"
+        ]
+      },
+      "first_0_5s": {
+        "rms_dbfs": -13.14,
+        "centroid_hz": 78,
+        "below_120hz_pct": 99.2,
+        "strongest_peaks": [
+          "73.2 Hz D2",
+          "123.0 Hz B2",
+          "87.9 Hz F2"
+        ]
+      },
+      "quarter_rms_dbfs": [
+        -15.19,
+        -15.66,
+        -15.7,
+        -15.31
+      ],
+      "sample_jump_max_dbfs": -27.4,
+      "nearby_sample_delta_p95_dbfs": -37.17,
+      "raw_wav_sha256": "cd88bcfdaab3f5c8f49c5e5c02a99356306e431e2b6d63aa61a3d2af2bf433d5"
+    },
+    "B": {
+      "full": {
+        "rms_dbfs": -15.37,
+        "centroid_hz": 178,
+        "below_120hz_pct": 82.2,
+        "strongest_peaks": [
+          "73.2 Hz D2",
+          "123.0 Hz B2",
+          "105.5 Hz Ab2"
+        ]
+      },
+      "first_0_5s": {
+        "rms_dbfs": -13.08,
+        "centroid_hz": 78,
+        "below_120hz_pct": 99.2,
+        "strongest_peaks": [
+          "73.2 Hz D2",
+          "123.0 Hz B2",
+          "87.9 Hz F2"
+        ]
+      },
+      "quarter_rms_dbfs": [
+        -15.13,
+        -15.62,
+        -15.12,
+        -15.64
+      ],
+      "sample_jump_max_dbfs": -27.63,
+      "nearby_sample_delta_p95_dbfs": -37.28,
+      "raw_wav_sha256": "7900acc4df33ae53142423bf05627eea8b726e381e639cfe8f4b53e2eaaa9501"
+    },
+    "C": {
+      "full": {
+        "rms_dbfs": -16.7,
+        "centroid_hz": 288,
+        "below_120hz_pct": 42.8,
+        "strongest_peaks": [
+          "82.0 Hz E2",
+          "164.1 Hz E3",
+          "102.5 Hz Ab2"
+        ]
+      },
+      "first_0_5s": {
+        "rms_dbfs": -13.78,
+        "centroid_hz": 89,
+        "below_120hz_pct": 98.3,
+        "strongest_peaks": [
+          "82.0 Hz E2",
+          "164.1 Hz E3",
+          "123.0 Hz B2"
+        ]
+      },
+      "quarter_rms_dbfs": [
+        -15.91,
+        -16.18,
+        -17.79,
+        -17.15
+      ],
+      "sample_jump_max_dbfs": -27.21,
+      "nearby_sample_delta_p95_dbfs": -37.36,
+      "raw_wav_sha256": "1f7dd4b41c6c4a9e6352d1cbffa4ebf32589c9d63d67bc13e1e25c2b54a71ad8"
+    }
+  },
+  "pairwise": {
+    "AB": {
+      "waveform_cosine": 0.9669,
+      "first_50ms_cosine": 0.9995,
+      "six_second_blocks": [
+        0.9979,
+        0.9987,
+        0.9113,
+        0.962
+      ]
+    },
+    "AC": {
+      "waveform_cosine": 0.2386,
+      "first_50ms_cosine": 0.8422,
+      "six_second_blocks": [
+        0.2179,
+        0.2255,
+        0.2858,
+        0.2378
+      ]
+    },
+    "BC": {
+      "waveform_cosine": 0.2362,
+      "first_50ms_cosine": 0.8358,
+      "six_second_blocks": [
+        0.2196,
+        0.2266,
+        0.2626,
+        0.2455
+      ]
+    }
+  }
+}

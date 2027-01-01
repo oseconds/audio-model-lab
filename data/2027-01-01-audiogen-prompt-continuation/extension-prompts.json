@@ -1,0 +1,14 @@
+{
+  "tool": "OpenAI Sound extend_audio",
+  "source": "original.wav (A2 from the earlier music study)",
+  "source_seconds": 24,
+  "new_seconds": 24,
+  "seed": 71942,
+  "sampling": "default",
+  "captions": {
+    "A": "Original instrumental music cue for an audiovisual installation. No vocals, dialogue or literal environmental sound effects. Experimental breakbeat IDM with dub-influenced space, 160 BPM, 4/4, D minor. Chopped syncopated break drums with a punchy kick and dry snare, deep sine sub-bass, sparse filtered minor-key synth chords and short metallic FM plucks with a tempo-synced dub delay. Structure the 24 seconds as four bars of sparse drums and bass, four bars adding the chords, four bars with denser drum edits and plucks, then four bars stripping back to a clean ending. Precise, spacious, restrained and rhythmically intricate.",
+    "B": "Continue the preceding audio naturally.",
+    "C": "A slow, intimate acoustic chamber waltz at 72 BPM in E major. Solo felt piano plays a gentle three-beat melody with a bowed cello sustaining warm legato notes. Soft dynamics, spacious natural room reverb, no electronic drums or vocals."
+  },
+  "join": "Direct PCM concatenation without fades, gain changes or time alignment."
+}

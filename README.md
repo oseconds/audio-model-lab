@@ -110,6 +110,7 @@ Different-size encodings of the long files did not establish a simple byte limit
 
 | Date (KST) | Study and run IDs | What happened | Evidence |
 |---|---|---|---|
+| 2027-01-01 | [AudioGen prompt descriptions and continuation](experiments/2027-01-01-audiogen-prompt-continuation.md) · SFX, music, extension and rhythm | The repeated and neutral continuation prompts produced closely correlated waveforms in this run. High onset scores also occurred in the waltz condition. | [Data and MP3 listening copies](data/2027-01-01-audiogen-prompt-continuation/) · [Replay](scripts/analysis/audiogen-2027-01-01/README.md) |
 | 2026-12-26 | [Astra Work listening tests](experiments/2026-12-26-astra.md) · D0, D1 and probes | A 16-minute item yielded four of five words. Filtering and MP3 did not reliably improve bass-dip detection. | [Trials](data/2026-12-26-astra/) · [Run again](docs/listening-benchmark.md) |
 | 2026-12-26 | [Model audio input, stereo width and the 18 ms delay](experiments/2026-12-26-monitoring.md) · Probes and R2 | Separate channels resolved eight pan events. Narrowing raised correlation to 0.883 with an identical mono fold. | [Responses](data/2026-12-26-monitoring/probes.csv) · [Depth](data/2026-12-26-monitoring/depth.csv) |
 | 2026-12-26 | [What a mono audition and a single FFT miss](experiments/2026-12-26-listening-and-measurement.md) · H1 and S1 | Reversal preserved global magnitude. Removing all side energy left the mono signal unchanged. | [H1](data/2026-12-26-review/H1.csv) · [S1](data/2026-12-26-review/S1.csv) |
