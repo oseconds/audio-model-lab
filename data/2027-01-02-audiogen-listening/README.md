@@ -33,3 +33,5 @@ The last pair also introduces instrument names. The test cannot separate the inf
 ![Normalized spectral flux for all six clips](onsets.png)
 
 Positive changes in mean channel log magnitude were averaged across bins in 5 ms Hann windows. Each trace is scaled to its own maximum. Peak prominence threshold 0.16, minimum spacing 60 ms. Peaks include hats and other attacks, so they are not a kick transcription.
+
+[Follow-up: kick placement and word-only control](kick-grid/)
